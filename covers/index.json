@@ -538,5 +538,10 @@
     "src": "covers/the-european-physical-journal-d.jpg",
     "kind": "cover",
     "credit": "Journal cover · The European Physical Journal D"
+  },
+  "applied biochemistry and microbiology": {
+    "src": "covers/applied-biochemistry-and-microbiology.jpg",
+    "kind": "cover",
+    "credit": "Journal cover · Applied Biochemistry and Microbiology"
   }
 }
