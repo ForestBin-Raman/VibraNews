@@ -1,0 +1,250 @@
+{
+  "id": "2026-11-30",
+  "number": 5,
+  "date": "2026-11-30",
+  "window": [
+    "2026-11-30",
+    "2026-11-30"
+  ],
+  "articles": [
+    {
+      "id": "10-1016-j-ijheatmasstransfer-2026-129939-298ebc",
+      "date": "2026-11-28",
+      "title": "Heat transfer during drop impact on a heated wall film",
+      "authors": "Lukas Weimar, Jeanette Hussong, Ilia V. Roisman",
+      "institutions": [
+        "Technische Universität Darmstadt"
+      ],
+      "journal": "International Journal of Heat and Mass Transfer",
+      "doi": "10.1016/j.ijheatmasstransfer.2026.129939",
+      "url": "https://doi.org/10.1016/j.ijheatmasstransfer.2026.129939",
+      "oa": true,
+      "license": "CC BY",
+      "categories": [
+        "General Technology"
+      ],
+      "glyph": "raman",
+      "summary": "The impact of a single drop on a wetted wall is relevant to numerous industrial applications, especially spray cooling. When the impinging drop is colder than the wall film, the impact produces a local and transient decrease in the wall temperature whose magnitude and duration depend on both the impact hydrodynamics and the subsequent heat conduction. In the present study, synchronized high-speed shadowgraphy and infrared thermography are used to resolve the impact morphology and the two-dimensional temperature field at the film–substrate interface for single silicone-oil drops impacting on heated silicone-oil films. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-70769-3030-3214-srt-4-4-2026-9-59f79a",
+      "date": "2026-11-28",
+      "title": "DETERMINING THE SPECTRAL CHARACTERISTICS OF ROCKS USING FIELD SPECTROMETRIC DATA AND DISCRIMINATING THEM IN ASTER SATELLITE IMAGERY (A CASE STUDY OF THE VAXSHIVAR SITE)",
+      "authors": "Miraziz Mirali Turanboyev, Khasanov Numonjon Rakhmatovich",
+      "institutions": [
+        "National University of Uzbekistan"
+      ],
+      "journal": "Sanoatda raqamli texnologiyalar.",
+      "doi": "10.70769/3030-3214.srt.4.4.2026.9",
+      "url": "https://doi.org/10.70769/3030-3214.srt.4.4.2026.9",
+      "oa": true,
+      "license": "CC BY",
+      "categories": [
+        "Environmental",
+        "Spectral Imaging",
+        "Data Analysis & AI"
+      ],
+      "glyph": "hsi",
+      "summary": "This article presents a methodology for using rock spectral curves obtained through field spectrometry to discriminate surfaces spectrally similar to reference samples in ASTER multispectral satellite imagery. The spectral characteristics of rock samples collected under field conditions at the Vaxshivar site were investigated. Spectra acquired using a Spectral Evolution PSM-3500 spectrometer were compiled into a local reference spectral library within the ENVI software environment. The research methodology encompasses satellite image preprocessing, matching field spectra to the sensor’s spectral bands, and identifying spectral targets using the Target Detection Wizard module. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": {
+        "src": "covers/sanoatda-raqamli-texnologiyalar.jpg",
+        "kind": "cover",
+        "credit": "Journal cover · Sanoatda raqamli texnologiyalar."
+      },
+      "source": "openalex"
+    },
+    {
+      "id": "10-1039-d6an00960c-136c23",
+      "date": "2026-11-27",
+      "title": "SERS detection of serum methotrexate using nanotriangle substrates",
+      "authors": "Demishkevich E, Anoshin A, Zozulya A, Zyubin A, Stefanova S, Frolova D, Mamaeva P, Rafalskiy V, Lyatun I, Samusev I",
+      "institutions": [
+        "Immanuel Kant Baltic Federal University",
+        "Chemical Analysis and Materials Research Centre"
+      ],
+      "journal": "The Analyst",
+      "doi": "10.1039/d6an00960c",
+      "url": "https://doi.org/10.1039/d6an00960c",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "SERS / TERS"
+      ],
+      "glyph": "sers",
+      "summary": "Low-cost SERS methodology based on silver nanotriangle (AgNT) sensors deposited on titanium and borosilicate glass was developed for therapeutic drug monitoring of methotrexate (MTX). Raman spectra of serum from 14 MTX-treated patients and 20 healthy volunteers were recorded at 532 nm and classified above/below the clinically relevant 0.71 μM threshold using a Gradient Boosting Classifier (GBC) and k-nearest neighbors (KNN). The best results were obtained on titanium substrates with baseline-corrected and normalized spectra using GBC (precision: 85%, recall: 85%, F 1-score: 80%, and specificity: 77%), and signal reproducibility (RSD ≤ 20%). …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "europepmc"
+    },
+    {
+      "id": "10-1002-adfm-79315-622189",
+      "date": "2026-11-27",
+      "title": "Enhanced Sensitivity to Blackbody Radiation in Spintronic Poisson Bolometers",
+      "authors": "Ziyi Yang, Sakshi Gupta, Jehan Shalabi, Daien He, Leif Bauer, Mohamed A. Mousa, Angshuman Deka, Zubin Jacob",
+      "institutions": [
+        "Elmore Family School of Electrical and Computer Engineering Purdue University",
+        "Department of Physics and Astronomy Purdue University",
+        "Birck Nanotechnology Center Purdue University"
+      ],
+      "journal": "Advanced Functional Materials",
+      "doi": "10.1002/adfm.79315",
+      "url": "https://doi.org/10.1002/adfm.79315",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "General Technology"
+      ],
+      "glyph": "raman",
+      "summary": "High‐sensitivity long‐wave infrared (LWIR) detection is crucial for observing weak thermal radiation. Recently, the Poisson bolometer has been proposed as a fundamentally new platform for uncooled infrared detection. In contrast to traditional analog detectors, where signal and noise are determined by continuous currents or voltages, the Poisson bolometer's signal and noise are governed by Poissonian counting statistics regardless of the light source. In this work, we demonstrate advancements in uncooled infrared detection towards cryogenic‐level sensitivity through the integration of spintronic and plasmonic materials. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "https-europepmc-org-article-pmc-pmc13814621-b1ac24",
+      "date": "2026-11-17",
+      "title": "Deuterium isotope probing Raman microspectroscopy reveals reduced anabolic activity of Listeria monocytogenes recovered from stressed biofilms",
+      "authors": "Dikec J, Shakya S, Marcoux P, Brauge T",
+      "institutions": [
+        "Laboratory for Food Safety"
+      ],
+      "journal": "Biofilm",
+      "doi": null,
+      "url": "https://europepmc.org/article/PMC/PMC13814621",
+      "oa": true,
+      "license": "CC BY",
+      "categories": [
+        "Spontaneous Raman"
+      ],
+      "glyph": "raman",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "europepmc"
+    },
+    {
+      "id": "10-1039-d6sc07011f-0874a7",
+      "date": "2026-11-17",
+      "title": "Weak H-bonds facilitate Li<sup>+</sup> transport in concentrated aqueous LiTFSI solutions",
+      "authors": "Nolten M, de Giovanetti M, Wolf M, Schwaab G, Rotenberg B, Havenith M",
+      "institutions": [
+        "Ruhr University Bochum 44801 Bochum Germany",
+        "Sorbonne Université",
+        "FR CNRS 3459 80039 Amiens Cedex France"
+      ],
+      "journal": "Chemical science",
+      "doi": "10.1039/d6sc07011f",
+      "url": "https://doi.org/10.1039/d6sc07011f",
+      "oa": true,
+      "license": "CC BY",
+      "categories": [
+        "THz & Low-Frequency"
+      ],
+      "glyph": "thz",
+      "summary": "A comprehensive understanding of the microscopic processes governing ion transport in concentrated electrolyte solutions is essential for developing efficient, water-based batteries and energy storage devices. LiTFSI has emerged as a model system for water-in-salt (WiS) electrolytes because it can be investigated over a wide concentration range. Here, we combine Raman and THz spectroscopy with classical MD simulations to elucidate the reorganization of the water network across concentrations ranging from 1 to 21 mol kg -1 . …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "europepmc"
+    },
+    {
+      "id": "10-1021-acsomega-6c11174-e953f0",
+      "date": "2026-11-09",
+      "title": "Tree-Based Classification of Functional Groups from IR Spectra: Feature Importance Corroborates Quantum-Chemical Fragment Frequencies",
+      "authors": "Secario MK, Lue SJ",
+      "institutions": [
+        "Chang Gung University",
+        "Chang Gung Memorial Hospital",
+        "Ming-Chi University of Technology"
+      ],
+      "journal": "ACS omega",
+      "doi": "10.1021/acsomega.6c11174",
+      "url": "https://doi.org/10.1021/acsomega.6c11174",
+      "oa": true,
+      "license": "CC BY-NC-ND",
+      "categories": [
+        "IR / NIR",
+        "Data Analysis & AI"
+      ],
+      "glyph": "ir",
+      "summary": "Fourier-transform infrared (FTIR) spectroscopy is a widely used analytical technique for identifying functional groups (FGs) in chemical compounds, but its interpretation remains labor-intensive and reliant on expert knowledge, especially for complex or multicomponent samples. This study presents a tree-based random forest (RF) machine-learning framework, successfully developed to predict the presence of specific FG from an infrared spectra database. Stratification was employed to address positive class imbalance, maintaining the F1-score drop under 12% across models. All models achieved strong overall performance, with accuracy, F1-score, ROC-AUC, and out-of-bag (OOB) scores exceeding 0.8. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "europepmc"
+    },
+    {
+      "id": "10-1016-j-apsusc-2026-169083-2d74c9",
+      "date": "2026-11-01",
+      "title": "Low-wavenumber SERS studies of semiconductor silicon and applications in doping concentration profile measurements and surface damage investigations",
+      "authors": "Atchutananda Surampudi, Mool C. Gupta",
+      "institutions": [
+        "University of Virginia"
+      ],
+      "journal": "Applied Surface Science",
+      "doi": "10.1016/j.apsusc.2026.169083",
+      "url": "https://doi.org/10.1016/j.apsusc.2026.169083",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Materials",
+        "SERS / TERS"
+      ],
+      "glyph": "sers",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-62347-xjkp6831-ba035c",
+      "date": "2026-10-25",
+      "title": "Enzymatic dissolution of calcium oxalate calculi using oxalate decarboxylase: an in vitro pilot study",
+      "authors": "Savin Z, Shliselberg A, Serna JS, Frangopoulos E, Gassmann K, Gupta K, Durbhakula V, Gallante B, Atallah WM, Kyprianou N, Gupta M",
+      "institutions": [
+        "Icahn School of Medicine at Mount Sinai New York",
+        "Lewyt College of Veterinary Medicine",
+        "Tisch Cancer Institute"
+      ],
+      "journal": "American journal of clinical and experimental urology",
+      "doi": "10.62347/xjkp6831",
+      "url": "https://doi.org/10.62347/xjkp6831",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Nephrology",
+        "IR / NIR"
+      ],
+      "glyph": "ir",
+      "summary": "Introduction Chemical dissolution of kidney stones has been studied, yet clinical application remains elusive. Previous research highlights the potential of biological systems to prevent or dissolve kidney stones, including the oxalate decarboxylase (ODC) enzyme, which catalyzes the conversion of oxalate into formate and carbon dioxide. This study examines the capability of ODC in promoting calcium-oxalate (Ca-Ox) stone breakdown in preclinical models. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "europepmc"
+    }
+  ],
+  "removed": [],
+  "updated": "2026-11-30"
+}
