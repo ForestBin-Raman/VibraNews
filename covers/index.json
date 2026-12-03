@@ -563,5 +563,15 @@
     "src": "covers/russian-physics-journal.jpg",
     "kind": "cover",
     "credit": "Journal cover · Russian Physics Journal"
+  },
+  "mineralogical magazine": {
+    "src": "covers/mineralogical-magazine.jpg",
+    "kind": "cover",
+    "credit": "Journal cover · Mineralogical Magazine"
+  },
+  "space science reviews": {
+    "src": "covers/space-science-reviews.jpg",
+    "kind": "cover",
+    "credit": "Journal cover · Space Science Reviews"
   }
 }
