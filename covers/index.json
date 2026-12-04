@@ -573,5 +573,10 @@
     "src": "covers/space-science-reviews.jpg",
     "kind": "cover",
     "credit": "Journal cover · Space Science Reviews"
+  },
+  "international journal of thermophysics": {
+    "src": "covers/international-journal-of-thermophysics.jpg",
+    "kind": "cover",
+    "credit": "Journal cover · International Journal of Thermophysics"
   }
 }
