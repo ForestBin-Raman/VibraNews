@@ -578,5 +578,25 @@
     "src": "covers/international-journal-of-thermophysics.jpg",
     "kind": "cover",
     "credit": "Journal cover · International Journal of Thermophysics"
+  },
+  "annals of cardiothoracic surgery": {
+    "src": "covers/annals-of-cardiothoracic-surgery.jpg",
+    "kind": "cover",
+    "credit": "Journal cover · Annals of cardiothoracic surgery"
+  },
+  "neural computing and applications": {
+    "src": "covers/neural-computing-and-applications.jpg",
+    "kind": "cover",
+    "credit": "Journal cover · Neural Computing and Applications"
+  },
+  "food and bioprocess technology": {
+    "src": "covers/food-and-bioprocess-technology.jpg",
+    "kind": "cover",
+    "credit": "Journal cover · Food and Bioprocess Technology"
+  },
+  "european radiology": {
+    "src": "covers/european-radiology.jpg",
+    "kind": "cover",
+    "credit": "Journal cover · European Radiology"
   }
 }
