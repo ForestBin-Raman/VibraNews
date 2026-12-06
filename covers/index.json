@@ -598,5 +598,10 @@
     "src": "covers/european-radiology.jpg",
     "kind": "cover",
     "credit": "Journal cover · European Radiology"
+  },
+  "lasers in medical science": {
+    "src": "covers/lasers-in-medical-science.jpg",
+    "kind": "cover",
+    "credit": "Journal cover · Lasers in medical science"
   }
 }
