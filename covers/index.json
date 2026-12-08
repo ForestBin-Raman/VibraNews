@@ -603,5 +603,25 @@
     "src": "covers/lasers-in-medical-science.jpg",
     "kind": "cover",
     "credit": "Journal cover · Lasers in medical science"
+  },
+  "communications physics": {
+    "src": "covers/communications-physics.jpg",
+    "kind": "cover",
+    "credit": "Journal cover · Communications Physics"
+  },
+  "izvestiya vysshikh uchebnykh zavedenii, radiofizika": {
+    "src": "covers/izvestiya-vysshikh-uchebnykh-zavedenii-radiofizika.jpg",
+    "kind": "cover",
+    "credit": "Journal cover · Izvestiya Vysshikh Uchebnykh Zavedenii, Radiofizika"
+  },
+  "high power laser science and engineering": {
+    "src": "covers/high-power-laser-science-and-engineering.jpg",
+    "kind": "cover",
+    "credit": "Journal cover · High Power Laser Science and Engineering"
+  },
+  "the european physical journal a": {
+    "src": "covers/the-european-physical-journal-a.jpg",
+    "kind": "cover",
+    "credit": "Journal cover · The European Physical Journal A"
   }
 }
