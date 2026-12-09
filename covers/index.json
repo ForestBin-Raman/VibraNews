@@ -623,5 +623,15 @@
     "src": "covers/the-european-physical-journal-a.jpg",
     "kind": "cover",
     "credit": "Journal cover · The European Physical Journal A"
+  },
+  "auiq technical engineering science": {
+    "src": "covers/auiq-technical-engineering-science.jpg",
+    "kind": "cover",
+    "credit": "Journal cover · AUIQ Technical Engineering Science"
+  },
+  "science china chemistry": {
+    "src": "covers/science-china-chemistry.jpg",
+    "kind": "cover",
+    "credit": "Journal cover · Science China Chemistry"
   }
 }
