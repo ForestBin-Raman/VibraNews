@@ -633,5 +633,20 @@
     "src": "covers/science-china-chemistry.jpg",
     "kind": "cover",
     "credit": "Journal cover · Science China Chemistry"
+  },
+  "polymer journal": {
+    "src": "covers/polymer-journal.jpg",
+    "kind": "cover",
+    "credit": "Journal cover · Polymer Journal"
+  },
+  "radio physics and radio astronomy": {
+    "src": "covers/radio-physics-and-radio-astronomy.jpg",
+    "kind": "cover",
+    "credit": "Journal cover · Radio physics and radio astronomy"
+  },
+  "journal of nondestructive evaluation": {
+    "src": "covers/journal-of-nondestructive-evaluation.jpg",
+    "kind": "cover",
+    "credit": "Journal cover · Journal of Nondestructive Evaluation"
   }
 }
