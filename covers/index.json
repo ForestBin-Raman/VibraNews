@@ -648,5 +648,15 @@
     "src": "covers/journal-of-nondestructive-evaluation.jpg",
     "kind": "cover",
     "credit": "Journal cover · Journal of Nondestructive Evaluation"
+  },
+  "current issues in molecular biology": {
+    "src": "covers/current-issues-in-molecular-biology.jpg",
+    "kind": "cover",
+    "credit": "Journal cover · Current Issues in Molecular Biology"
+  },
+  "npj 2d materials and applications": {
+    "src": "covers/npj-2d-materials-and-applications.jpg",
+    "kind": "cover",
+    "credit": "Journal cover · npj 2D Materials and Applications"
   }
 }
