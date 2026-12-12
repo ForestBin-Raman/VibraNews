@@ -658,5 +658,15 @@
     "src": "covers/npj-2d-materials-and-applications.jpg",
     "kind": "cover",
     "credit": "Journal cover · npj 2D Materials and Applications"
+  },
+  "aaps pharmscitech": {
+    "src": "covers/aaps-pharmscitech.jpg",
+    "kind": "cover",
+    "credit": "Journal cover · AAPS PharmSciTech"
+  },
+  "science china earth sciences": {
+    "src": "covers/science-china-earth-sciences.jpg",
+    "kind": "cover",
+    "credit": "Journal cover · Science China Earth Sciences"
   }
 }
