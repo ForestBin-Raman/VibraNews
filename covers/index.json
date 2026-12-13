@@ -668,5 +668,20 @@
     "src": "covers/science-china-earth-sciences.jpg",
     "kind": "cover",
     "credit": "Journal cover · Science China Earth Sciences"
+  },
+  "methods in molecular biology (clifton, n.j.)": {
+    "src": "covers/methods-in-molecular-biology-clifton-n-j.jpg",
+    "kind": "cover",
+    "credit": "Journal cover · Methods in molecular biology (Clifton, N.J.)"
+  },
+  "nature methods": {
+    "src": "covers/nature-methods.jpg",
+    "kind": "cover",
+    "credit": "Journal cover · Nature methods"
+  },
+  "ocean science": {
+    "src": "covers/ocean-science.jpg",
+    "kind": "cover",
+    "credit": "Journal cover · Ocean Science"
   }
 }
