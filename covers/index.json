@@ -683,5 +683,10 @@
     "src": "covers/ocean-science.jpg",
     "kind": "cover",
     "credit": "Journal cover · Ocean Science"
+  },
+  "light: advanced manufacturing": {
+    "src": "covers/light-advanced-manufacturing.jpg",
+    "kind": "cover",
+    "credit": "Journal cover · Light: Advanced Manufacturing"
   }
 }
