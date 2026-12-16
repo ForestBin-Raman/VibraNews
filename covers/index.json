@@ -688,5 +688,10 @@
     "src": "covers/light-advanced-manufacturing.jpg",
     "kind": "cover",
     "credit": "Journal cover · Light: Advanced Manufacturing"
+  },
+  "materials and structures": {
+    "src": "covers/materials-and-structures.jpg",
+    "kind": "cover",
+    "credit": "Journal cover · Materials and Structures"
   }
 }
