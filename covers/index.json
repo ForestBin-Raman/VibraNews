@@ -703,5 +703,10 @@
     "src": "covers/clays-and-clay-minerals.jpg",
     "kind": "cover",
     "credit": "Journal cover · Clays and Clay Minerals"
+  },
+  "russian chemical bulletin": {
+    "src": "covers/russian-chemical-bulletin.jpg",
+    "kind": "cover",
+    "credit": "Journal cover · Russian Chemical Bulletin"
   }
 }

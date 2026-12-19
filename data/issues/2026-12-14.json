@@ -4,7 +4,7 @@
   "date": "2026-12-14",
   "window": [
     "2026-12-14",
-    "2026-12-18"
+    "2026-12-19"
   ],
   "articles": [
     {
@@ -116,6 +116,28 @@
       "summary": "",
       "why": "",
       "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1016-j-optlaseng-2026-110335-b575e7",
+      "date": "2027-03-01",
+      "title": "Real-time reconstruction of broadband spectral-focusing coherent Anti-Stokes Raman scattering spectra based on finite impulse response Hilbert transform",
+      "authors": "Ran An, Geng Li, Ziying Xiong, Ziyuan Yi, Shaowei Feng, Haoyun Wei, Lieshan Zhang",
+      "institutions": [],
+      "journal": "Optics and Lasers in Engineering",
+      "doi": "10.1016/j.optlaseng.2026.110335",
+      "url": "https://doi.org/10.1016/j.optlaseng.2026.110335",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "SRS / CARS"
+      ],
+      "glyph": "srs",
+      "summary": "",
+      "why": "",
       "pick": false,
       "feature": false,
       "fig": null,
@@ -467,6 +489,163 @@
       "source": "crossref"
     },
     {
+      "id": "10-1002-chir-70188-74a042",
+      "date": "2027-01-01",
+      "title": "Chiral Nanofilms for Biosensing",
+      "authors": "Meng D, Yu Y, Liu L, Gao R, Huang Y",
+      "institutions": [
+        "School of Chemistry and Chemical Engineering",
+        "Zhejiang Key Laboratory of Organosilicon Material Technology",
+        "Zhejiang Provincial Key Laboratory of Pancreatic Disease"
+      ],
+      "journal": "Chirality",
+      "doi": "10.1002/chir.70188",
+      "url": "https://doi.org/10.1002/chir.70188",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Materials",
+        "SERS / TERS",
+        "Reviews"
+      ],
+      "glyph": "sers",
+      "summary": "Chiral nanofilms are two-dimensional chiral structures assembled from nanoscale building blocks, which combine chiral recognition capability with the distinctive optical, electrical, and ion-transport properties of nanostructures and have attracted extensive attention in biosensing and detection in recent years. This review summarizes recent progress in this field. The preparation strategies and chiral origins of chiral nanoparticles are first introduced, together with the main construction methods for two-dimensional chiral nanofilms, including interfacial self-assembly, Langmuir-Schaefer transfer, and chemical synthesis. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "europepmc"
+    },
+    {
+      "id": "10-1039-d6cp03513b-bfe652",
+      "date": "2027-01-01",
+      "title": "NH 3 -induced pressure broadening of selected mid-infrared absorption features of CO, N 2 O, NO, and NO 2",
+      "authors": "Nafi Farzana, Sibin Joseph, Midhun Suresh Kumar, Pranay Morajkar, Bo Shu, Ravi Fernandes, Zhechao Qu",
+      "institutions": [
+        "Institute for Semiconductor Technology",
+        "Hannover Centre for Optical Technologies",
+        "School of Chemical Sciences"
+      ],
+      "journal": "Physical Chemistry Chemical Physics",
+      "doi": "10.1039/d6cp03513b",
+      "url": "https://doi.org/10.1039/d6cp03513b",
+      "oa": true,
+      "license": "CC BY 3.0",
+      "categories": [
+        "Environmental"
+      ],
+      "glyph": "raman",
+      "summary": "NH 3 -induced pressure-broadening coefficients are reported for selected CO, N 2 O, NO, and NO 2 features, providing transition-specific line-shape data for quantitative TDLAS in NH 3 -rich environments.",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": {
+        "src": "covers/physical-chemistry-chemical-physics.jpg",
+        "kind": "cover",
+        "credit": "Journal cover · Physical Chemistry Chemical Physics"
+      },
+      "source": "crossref"
+    },
+    {
+      "id": "10-1039-d6an01340f-6a92ce",
+      "date": "2027-01-01",
+      "title": "Interfacial affinity engineering for direct, label-free intrinsic SERS for miRNA detection",
+      "authors": "Fatema Farhana, Farjana Haque, Omar Hamza Bin Manjur, Md. Akeruzzaman Shaon, Milkiyas Toru Tantu, Kiran Shrestha, Liang Qiao, Kevin M. Koo, Muhammad J. A. Shiddiky",
+      "institutions": [],
+      "journal": "The Analyst",
+      "doi": "10.1039/d6an01340f",
+      "url": "https://doi.org/10.1039/d6an01340f",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "SERS / TERS"
+      ],
+      "glyph": "sers",
+      "summary": "Sensitive detection of microRNAs (miRNAs) without enzymatic amplification or Raman reporters remains challenging, particularly in biological samples. Here, we report an intrinsic surface-enhanced Raman scattering (SERS) method that exploits the...",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1039-d6ay01882c-876722",
+      "date": "2027-01-01",
+      "title": "Machine learning modelling for quantitative prediction of facial skin parameters using hyperspectral imaging",
+      "authors": "Ao Wang, Shuangfeng Xiang, Cuiling Liu, Chaoyue Tan, Qianyang Xu",
+      "institutions": [
+        "School of Computer and Artificial Intelligence",
+        "Beijing Technology and Business University"
+      ],
+      "journal": "Analytical Methods",
+      "doi": "10.1039/d6ay01882c",
+      "url": "https://doi.org/10.1039/d6ay01882c",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Dermatology",
+        "Spectral Imaging",
+        "Data Analysis & AI"
+      ],
+      "glyph": "hsi",
+      "summary": "Comparisons with site means assess the added value of spectra, and exploratory maps show predicted melanin and erythema indices.",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": {
+        "src": "covers/analytical-methods.jpg",
+        "kind": "cover",
+        "credit": "Journal cover · Analytical Methods"
+      },
+      "source": "crossref"
+    },
+    {
+      "id": "10-1039-d6nr01206j-281338",
+      "date": "2027-01-01",
+      "title": "Deep Learning Based Angle-Insensitive Hyperspectral Imaging with Broadband Gradient Plasmonic Nano-island Filter",
+      "authors": "Han Ye, Haixin Chen, Han-lei Xu, Huameng Li, Hongru Li, Shouhuan Zhou, Guoliang Deng, Hao Zhou",
+      "institutions": [],
+      "journal": "Nanoscale",
+      "doi": "10.1039/d6nr01206j",
+      "url": "https://doi.org/10.1039/d6nr01206j",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Spectral Imaging",
+        "Data Analysis & AI"
+      ],
+      "glyph": "hsi",
+      "summary": "This study presents a computational hyperspectral imaging system that integrates a broadband gradient plasmonic nano-island filter (BGF) as an angle-insensitive spectral encoding element with a one-dimensional residual network (1D-ResNet18) for...",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-26119-1990-3391-2026-81-4-809-820-003ce1",
+      "date": "2026-12-22",
+      "title": "Wideband Digital Spectrometer of the 2.9–18 GHz Range for RATAN-600",
+      "authors": "Anatoly Ripak, Vladimir Bogod, Tatyana Kaltman, I. Tsarik, Mikhail Lebedev",
+      "institutions": [],
+      "journal": "Astrophysical Bulletin",
+      "doi": "10.26119/1990-3391-2026-81-4-809-820",
+      "url": "https://doi.org/10.26119/1990-3391-2026-81-4-809-820",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "General Technology"
+      ],
+      "glyph": "raman",
+      "summary": "The use of high frequency and temporal resolution spectrometry is a promising approach for solar activity research, which substantially expands the capabilities of RATAN-600 in this field. Therefore, a new radio spectrometer operating in the 2.9–18 GHz range has been designed and developed, primarily for solar observations. It is based on digital radio-astronomical signal processing principles previously tested with a decimeter-wave radiometer and incorporates a kurtosis-based method for removing non-Gaussian interference in real time, without gaps in either frequency or time. The maximum frequency resolution is 82 kHz, and the temporal resolution is 12.5 ms. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
       "id": "10-1186-s41747-026-00855-3-9a5b7d",
       "date": "2026-12-18",
       "title": "Multimodality imaging and ex vivo characterization of a gold nanoparticle-functionalized iron bioresorbable stent in a rabbit model: early corrosion and favorable vascular healing",
@@ -483,6 +662,503 @@
       ],
       "glyph": "raman",
       "summary": "Objective We evaluated early corrosion-product formation, vascular healing, and biocompatibility of a gold nanoparticle (AuNPs)-functionalized iron bioresorbable stent. Materials and methods Fe–AuNPs, bare-iron (Fe), and cobalt–chromium (Cr–Co) stents were implanted in the infrarenal aorta of New Zealand White rabbits ( n = 5 per group). Angiography, cone-beam computed tomography, and optical coherence tomography (OCT) were performed at baseline and days 30 and 90. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "https-europepmc-org-article-pmc-pmc13879150-067992",
+      "date": "2026-12-18",
+      "title": "Unveiling Interfacial Water Dynamics and Destabilization in SNEDDS via Kramers–Kronig ATR-FTIR Spectroscopy",
+      "authors": "Ochoa-Rodríguez L, Mauricio-Sánchez R, Bravo-Alfaro D, Luna-Barcenas G, Mendoza-Galván A",
+      "institutions": [
+        "Centro de Investigación y de Estudios Avanzados del Instituto Politécnico Nacional",
+        "Tecnológico de Monterrey"
+      ],
+      "journal": "ACS omega",
+      "doi": null,
+      "url": "https://europepmc.org/article/PMC/PMC13879150",
+      "oa": true,
+      "license": "CC BY",
+      "categories": [
+        "Environmental",
+        "IR / NIR"
+      ],
+      "glyph": "ir",
+      "summary": "Attenuated total reflection Fourier transform infrared (ATR-FTIR) spectroscopy probes molecular microenvironments effectively. However, raw ATR spectra often exhibit anomalous dispersion, making quantitative analysis of complex colloidal systems more challenging, such as self-nanoemulsifying drug delivery systems (SNEDDS). This study determined the intrinsic infrared optical constants via Kramers–Kronig transformations of s-polarized ATR reflectivity data, and the absorption coefficient (α) of pure surfactant molecules (Cremophor EL, Labrafil M1944CS, Labrasol), the bioactive monoterpene geraniol, their anhydrous blends, and subsequent nanoemulsions during progressive hydration. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "europepmc"
+    },
+    {
+      "id": "10-7566-jpsj-96-013601-397e90",
+      "date": "2026-12-18",
+      "title": "First Direct Evidence for a Structural Phase Transition to a Noncentrosymmetric Polar State in BaIrO 3",
+      "authors": "S.P. Anjali Devi, Shuma Kamifukumoto, Kaede Unten, Takumi Hasegawa, Ai Maeda, Yasuhito Kobayashi, Hidefumi Takahashi, Shintaro Ishiwata, Yoshihiko Okamoto, Jun‐ichi Yamaura, Kazuyuki Matsuhira",
+      "institutions": [
+        "Kyushu Institute of Technology",
+        "Hiroshima University",
+        "The University of Osaka"
+      ],
+      "journal": "Journal of the Physical Society of Japan",
+      "doi": "10.7566/jpsj.96.013601",
+      "url": "https://doi.org/10.7566/jpsj.96.013601",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Spontaneous Raman"
+      ],
+      "glyph": "raman",
+      "summary": "We investigate the unknown symmetry of the low-temperature state of BaIrO 3 associated with the weak-ferromagnetic–metal–insulator transition at T c ≈ 180 K using geometry-resolved laser Doppler vibrometry and Raman spectroscopy. A finite piezoelectric response develops below T c, in sharp contrast to its absence in the high-temperature centrosymmetric phase. The displacement response perpendicular to c-plane exhibits pronounced directional dependence, with the strongest response for an electric field applied along the b-axis. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-26599-phys-2022-9320426-fb8fa0",
+      "date": "2026-12-18",
+      "title": "TAKING RAMAN SPECTROSCOPY AS A REFERENCE: TALKING ABOUT THE INTEGRATION OF MEDICINE AND PHYSICS IN COLLEGE PHYSICS EXPERIMENTS",
+      "authors": "Shilian DONG, Han TANG",
+      "institutions": [],
+      "journal": "Physics and Engineering",
+      "doi": "10.26599/phys.2022.9320426",
+      "url": "https://doi.org/10.26599/phys.2022.9320426",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Spontaneous Raman",
+        "General Technology"
+      ],
+      "glyph": "raman",
+      "summary": "The domestic university physics experiment has experienced nearly a hundred years of development and upgrading. Today's physics experiment teaching is not only aimed at students majoring in pure physics, but also has become an experimental public science class for students majoring in many kinds of majors. In the context of the “14th Five-Year Plan”, how to use the curriculum content of the cross-integration to cultivate talents that are more suitable for the needs of social development? …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-3390-nano16241684-cf0a87",
+      "date": "2026-12-18",
+      "title": "Iron-Based Nanostructures for Surface-Enhanced Raman Scattering: Mechanisms, Structure–Property Relationships, and Emerging Applications",
+      "authors": "Bohan Sun, Jiaran Wu, Yinong Wang",
+      "institutions": [
+        "Leicester International Institute",
+        "School of General Education"
+      ],
+      "journal": "Nanomaterials",
+      "doi": "10.3390/nano16241684",
+      "url": "https://doi.org/10.3390/nano16241684",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Materials",
+        "SERS / TERS"
+      ],
+      "glyph": "sers",
+      "summary": "How much of the SERS activity reported for iron-based materials is intrinsic, and how much is borrowed from a noble-metal partner? This review grades the surveyed literature—iron oxides, iron oxyhydroxides, and their composites—along two independent dimensions: whether a Raman enhancement was actually measured, and whether the mechanism invoked for that enhancement was experimentally demonstrated. Direct intrinsic SERS activity was identified only for α-Fe2O3 and Fe3O4, with reported EFs of 101–104. No direct intrinsic SERS activity of FeOOH was identified within the literature surveyed. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1063-5-0356275-643e88",
+      "date": "2026-12-18",
+      "title": "Raman mapping of CVD-grown monolayer MoS2: Correlating flake morphology and laser-heating response",
+      "authors": "M. Eckert, R. Stosch, T. Voss, S. Wundrack",
+      "institutions": [
+        "Institut für Halbleitertechnik",
+        "Laboratory of Emerging Nanometrology (LENA) der Technischen Universität Braunschweig 3"
+      ],
+      "journal": "AIP Advances",
+      "doi": "10.1063/5.0356275",
+      "url": "https://doi.org/10.1063/5.0356275",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Spontaneous Raman",
+        "THz & Low-Frequency"
+      ],
+      "glyph": "thz",
+      "summary": "We present a systematic investigation of laser-heating-induced changes in the E2g1 and A1g phonon modes of chemical vapor deposition (CVD)-grown monolayer MoS2 on SiO2/Si using spatially resolved Raman mapping at excitation powers from 2 to 32 mW. The resulting temperature variation due to laser heating was evaluated by optothermal thermometry based on laser-induced Raman shifts using temperature coefficients independently calibrated via an external heating stage. By comparing flakes ranging from pristine monolayers to regions with growth residues and coalesced domains, we show that structural inhomogeneities strongly affect the laser-induced phonon shifts. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1038-s40494-026-03196-x-d09672",
+      "date": "2026-12-18",
+      "title": "Preliminary study for the identification of parchment species using PLS-DA and ER-FTIR spectroscopy",
+      "authors": "Patrick Layton, Hend Mahgoub, Jirí Vnoucek, Bernhard Spangl, Matija Strlič, Maria Theisen, Katja Sterflinger, Johannes Tintner-Olifiers",
+      "institutions": [],
+      "journal": "npj Heritage Science",
+      "doi": "10.1038/s40494-026-03196-x",
+      "url": "https://doi.org/10.1038/s40494-026-03196-x",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Art & Heritage",
+        "IR / NIR",
+        "Data Analysis & AI"
+      ],
+      "glyph": "ir",
+      "summary": "The identification of animal species in parchment is one of the essential tools for understanding manuscript production, yet traditional methods often require physical contact or specialized expertise. While proteomics and visual analysis are effective, there is a growing need for entirely contactless, non-destructive techniques. This study evaluates the efficacy of External Reflectance Fourier-Transform Infrared (ER-FTIR) spectroscopy combined with chemometric analysis to differentiate between modern calf, sheep, and goat parchments. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1007-s11172-026-5177-x-7df813",
+      "date": "2026-12-18",
+      "title": "Thermal evolution of armstrongite: high-temperature vibrational spectroscopy data",
+      "authors": "E. V. Kaneva, A. I. Bogdanov, V. V. Gavrilenko, P. V. Radomskiy, T. A. Radomskaya, R. Yu. Shendrik",
+      "institutions": [],
+      "journal": "Russian Chemical Bulletin",
+      "doi": "10.1007/s11172-026-5177-x",
+      "url": "https://doi.org/10.1007/s11172-026-5177-x",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "General Technology"
+      ],
+      "glyph": "raman",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": {
+        "src": "covers/russian-chemical-bulletin.jpg",
+        "kind": "cover",
+        "credit": "Journal cover · Russian Chemical Bulletin"
+      },
+      "source": "crossref"
+    },
+    {
+      "id": "10-1021-acs-iecr-6c04778-eb2287",
+      "date": "2026-12-18",
+      "title": "Mechanistic Elucidation of Radical Generation in the Peroxide–Sulfite Redox Initiator by Time-Resolved EPR and In Situ ATR-IR Spectroscopy",
+      "authors": "Xingyue Shi, Erlita Mastan, Xingfen Huang, Ling Yuan, Wenjie Fu, Mingshuang Niu, Zhen Wei, Min Cai, Khak Ho Lim, Zhong Zeng, Miguel A. Bañares, Bo-Geng Li, Wen-Jun Wang, Qingyue Wang",
+      "institutions": [
+        "Institute of Zhejiang University-Quzhou",
+        "Ltd",
+        "The Chinese University of Hong Kong"
+      ],
+      "journal": "Industrial &amp; Engineering\nChemistry Research",
+      "doi": "10.1021/acs.iecr.6c04778",
+      "url": "https://doi.org/10.1021/acs.iecr.6c04778",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Materials",
+        "IR / NIR"
+      ],
+      "glyph": "ir",
+      "summary": "Redox initiation enables efficient radical generation under mild conditions and is widely used in low-temperature synthesis and greener polymer manufacturing. However, the rapid and transient nature of redox radical formation renders the mechanism elusive, limiting the rational regulation of the resulting materials. Herein, we establish a mechanistic methodology that integrates in situ ATR-IR and time-resolved EPR spectroscopies to elucidate the radical-generation mechanism of a representative peroxide–sulfite redox initiation system based on tBuOOH-Na2S2O5. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1103-b7bv-9tmd-5977ba",
+      "date": "2026-12-18",
+      "title": "Symmetry-enforced extinctions in inelastic neutron scattering from molecular spin clusters",
+      "authors": "Shadan Ghassemi Tabrizi",
+      "institutions": [],
+      "journal": "Physical Review B",
+      "doi": "10.1103/b7bv-9tmd",
+      "url": "https://doi.org/10.1103/b7bv-9tmd",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Other Vibrational"
+      ],
+      "glyph": "raman",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1002-slct-75556-b0fde9",
+      "date": "2026-12-18",
+      "title": "Engineering Cu Substitution in NiFe 2 O 4 Spinel Ferrites for Enhanced Photocatalytic Degradation of Methyl Orange",
+      "authors": "Umesh D. Babar, Shruti S. Patil, Aditya M. Savarde, Sameer E. Desai, Aviraj R. Kuldeep, Jayashree S. Kshirsagar, Kishan C. Rathod",
+      "institutions": [
+        "Department of Physics The New College Kolhapur Maharashtra India",
+        "Department of Chemistry The New College Kolhapur Maharashtra India",
+        "Department of Chemistry Shivaji University Kolhapur Maharashtra India"
+      ],
+      "journal": "ChemistrySelect",
+      "doi": "10.1002/slct.75556",
+      "url": "https://doi.org/10.1002/slct.75556",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Environmental",
+        "Materials",
+        "Spontaneous Raman",
+        "IR / NIR"
+      ],
+      "glyph": "ir",
+      "summary": "The development of efficient and reusable photocatalysts for dye‐contaminated wastewater treatment is of considerable environmental importance. In this study, Cu x Ni 1‐ x Fe 2 O 4 ( x = 0, 0.35, 0.55, and 0.65) spinel ferrite nanoparticles are synthesized using a citrate‐assisted sol–gel method and evaluated for the photocatalytic degradation of methyl orange (MO). The synthesized materials are calcined at 400°C for 5 h and characterized using x‐ray diffraction (XRD), Fourier‐transform infrared (FTIR) spectroscopy, Raman spectroscopy, scanning electron microscopy (SEM), and x‐ray photoelectron spectroscopy (XPS). …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1126-sciadv-aei0188-857110",
+      "date": "2026-12-18",
+      "title": "Ultrafast single-photon emission through mid-infrared gating",
+      "authors": "Chenglai Wang, Bin Yang, Guoxin Yin, Jianyu Ren, Wei Xiong",
+      "institutions": [],
+      "journal": "Science Advances",
+      "doi": "10.1126/sciadv.aei0188",
+      "url": "https://doi.org/10.1126/sciadv.aei0188",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "General Technology"
+      ],
+      "glyph": "raman",
+      "summary": "Controlling the temporal envelope of quantum light is central to ultrafast quantum spectroscopy and photonic technologies, yet most solid-state single-photon emitters rely on spontaneous emission with nanosecond-scale lifetimes. Here, we demonstrate quantum dots as an on-demand ultrafast single-photon emission light source by mid-infrared (MIR) gating. A visible pulse prepares an exciton, and a subsequent strong-field MIR pulse drives the emissive state into a weakly emissive (predominantly nonradiative) manifold, abruptly truncating the photoluminescence at a user-defined delay. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1088-1674-1056-aed07e-82782f",
+      "date": "2026-12-18",
+      "title": "Coherent trajectory control and synthesis of intense smooth attosecond pulse trains in high-order harmonic generation driven by ultraviolet-assisted squeezed infrared fields",
+      "authors": "Yuming Du, Ziming Zhao, Nan Xu, Jiaxin Han, Genliang Li, Jingyi Zhang, Shushan Zhou, Muhong Hu",
+      "institutions": [
+        "Liaoning Normal University",
+        "Huaiyin Normal University",
+        "Putian University"
+      ],
+      "journal": "Chinese Physics B",
+      "doi": "10.1088/1674-1056/aed07e",
+      "url": "https://doi.org/10.1088/1674-1056/aed07e",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "General Technology"
+      ],
+      "glyph": "raman",
+      "summary": "The development of attosecond pulse sources is a central goal of ultrafast science, yet high-order harmonic generation (HHG) still struggles to combine a strong coherent harmonic signal with a clean temporal emission. Using the one-dimensional time-dependent Schrödinger equation together with a semiclassical phase-space sampling of the driving field, we investigate HHG and attosecond pulse train (APT) synthesis driven by a composite field of a classical ultraviolet (UV) precursor and a quantum squeezed infrared (IR) field. The UV precursor enhances the coherent plateau emission relative to phase-squeezed IR alone. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1126-sciadv-aei0898-3ac639",
+      "date": "2026-12-18",
+      "title": "Subwavelength coherent scaling of high-order nonlinear light generation in bulk monolayer MoS 2 thin films",
+      "authors": "Boxuan Zhou, Yuancheng Jing, Chun-Chieh Yu, Haoyang Li, Ran Wang, Xingxu Yan, Xiaoqing Pan, Yu Huang, Wei Xiong, Xiangfeng Duan",
+      "institutions": [
+        "University of California",
+        "California NanoSystems Institute"
+      ],
+      "journal": "Science Advances",
+      "doi": "10.1126/sciadv.aei0898",
+      "url": "https://doi.org/10.1126/sciadv.aei0898",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Materials"
+      ],
+      "glyph": "raman",
+      "summary": "Monolayer transition metal dichalcogenides (e.g., MoS 2 ) exhibit exceptionally large optical nonlinearities for high-order nonlinear light generation (NLG), yet their inherent atomic thickness fundamentally limits light-matter interactions and thus conversion efficiency. Here, we overcome this intrinsic trade-off using a solution-processed bulk monolayer MoS 2 (BM-MoS 2 ) architecture composed of electronically decoupled MoS 2 monolayers separated by organic interlayers. This layered superstructure preserves the exceptional intrinsic nonlinear susceptibility of monolayer MoS 2 while enabling scalable interaction length. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1103-6vqp-l7vd-719426",
+      "date": "2026-12-18",
+      "title": "Quantum metrology via phonon-mediated two-axis two-spin interactions of silicon-vacancy centers in a diamond waveguide",
+      "authors": "Anying Feng, Jun Xu, Xiangming Hu",
+      "institutions": [],
+      "journal": "Physical Review A",
+      "doi": "10.1103/6vqp-l7vd",
+      "url": "https://doi.org/10.1103/6vqp-l7vd",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "General Technology"
+      ],
+      "glyph": "raman",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1364-oe-621979-1b7921",
+      "date": "2026-12-18",
+      "title": "Multi-objective optimization method for high-dimensional coupling parameters of photoacoustic cell based on GPR-AHS and its application in multi-component gas detection system",
+      "authors": "Zhenzhen Zhang, Jianlei Wang, shu meng wang, Ying Cui, Wenyang Xie, Qinduan Zhang",
+      "institutions": [],
+      "journal": "Optics Express",
+      "doi": "10.1364/oe.621979",
+      "url": "https://doi.org/10.1364/oe.621979",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Photoacoustic"
+      ],
+      "glyph": "pas",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1021-acsaom-6c00456-a6d075",
+      "date": "2026-12-18",
+      "title": "Excitation-Controlled Optical Transmission in Elastically Flexible Single-Crystalline Waveguides",
+      "authors": "Narayan Prasad, Uma Kurakula, Chandrabhan Dewangan, Ashish Verma, Raghavender Medishetty, Sesha Vempati",
+      "institutions": [
+        "Indian Institute of Technology Bhilai"
+      ],
+      "journal": "ACS Applied Optical Materials",
+      "doi": "10.1021/acsaom.6c00456",
+      "url": "https://doi.org/10.1021/acsaom.6c00456",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Materials"
+      ],
+      "glyph": "raman",
+      "summary": "Mechanically flexible optical waveguides with active control of the guided light are highly desirable for next-generation integrated photonic devices. Here, we report one-dimensional coordination polymer (CP) single crystals exhibiting mechanical flexibility, pronounced optical anisotropy, and excitation-controlled optical waveguiding. The crystal demonstrates reversible elastic bending with a maximum elastic strain of 3.02% while maintaining its structural integrity. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-26599-phys-2022-9320428-2afd82",
+      "date": "2026-12-18",
+      "title": "THEORETICAL AND EXPERIMENTAL STUDY ON WAVELENGTH MEASUREMENT OF OBLIQUE INCIDENCE DIFFRACTION GRATING VIA GEOMETRIC OPTICAL METHOD",
+      "authors": "Zhehao CHEN, Sinuo XU, Zhaoyue LYU",
+      "institutions": [],
+      "journal": "Physics and Engineering",
+      "doi": "10.26599/phys.2022.9320428",
+      "url": "https://doi.org/10.26599/phys.2022.9320428",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "General Technology"
+      ],
+      "glyph": "raman",
+      "summary": "The theory of oblique incidence diffraction grating for collimated light is analyzed by using direct geometric light path method and grating equation method. The analysis reveals that geometric optical path method is an exact analytical method for oblique incidence diffraction grating, and the grating equation method is the first-order approximation of the geometric method. In the experiment, based on the green light of low-pressure mercury lamp, the wavelength of violet light from low-pressure mercury lamp was measured by spectrometer when collimated light was obliquely incident to diffraction grating. The detailed method is as follows. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1038-s41598-026-83826-3-7cbf42",
+      "date": "2026-12-18",
+      "title": "SCAPE-net for hyperspectral image classification using spectrally conditioned all-pairs quantum entanglement",
+      "authors": "Dhanya Karapurath, Saikanth Gubbala, Thanmai Vengala, Suresh Aala, Ravi Kant Kumar, Sunil Chinnadurai",
+      "institutions": [],
+      "journal": "Scientific Reports",
+      "doi": "10.1038/s41598-026-83826-3",
+      "url": "https://doi.org/10.1038/s41598-026-83826-3",
+      "oa": true,
+      "license": "CC BY-NC-ND 4.0",
+      "categories": [
+        "Spectral Imaging"
+      ],
+      "glyph": "hsi",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-3847-1538-4357-aeb49a-63f048",
+      "date": "2026-12-18",
+      "title": "A Misaligned Debris Disk Relative to Host Star CPD-72 2713 from JWST/NIRCam Imaging",
+      "authors": "Jingwen 婧雯 Zhang 张, Maxwell A. Millar-Blanchaer, Kellen Lawson, Jarron Leisenring, Brendan P. Bowler, Aarynn L. Carter, Beth Biller, Tim D. Pearce, Sebastian Marino, Ellis Bogat, Robert J. De Rosa, Élodie Choquet, Julien H. Girard, Nicolas Godoy, S. Hinkley, Bruce Macintosh, Elisabeth C. Matthews, Shrishmoy Ray, Connor Vancil, Lisa Altinier",
+      "institutions": [
+        "University of California",
+        "University of Maryland",
+        "University of Arizona"
+      ],
+      "journal": "The Astrophysical Journal",
+      "doi": "10.3847/1538-4357/aeb49a",
+      "url": "https://doi.org/10.3847/1538-4357/aeb49a",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "IR / NIR",
+        "General Technology"
+      ],
+      "glyph": "ir",
+      "summary": "Observations of debris disks provide a valuable window to investigate the formation and evolution of planetary systems. We present high-contrast James Webb Space Telescope (JWST) Near-Infrared Camera observations of CPD-72 2713, a 24 Myr old star that belongs to the β Pic moving group. We obtained the first scattered-light images of the disk in both the F210M and F444W filters, revealing a nearly face-on orientation. Scattered-light images in the F210M and F444W filters both revealed a nearly face-on disk. Forward modeling yields disk radii of 55 . 4 − 3.2 + 3.0 au (F210M) and 39 . …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": {
+        "src": "covers/the-astrophysical-journal.jpg",
+        "kind": "cover",
+        "credit": "Journal cover · The Astrophysical Journal"
+      },
+      "source": "crossref"
+    },
+    {
+      "id": "10-26599-phys-2022-9320130-92284e",
+      "date": "2026-12-18",
+      "title": "OPTIMIZATION OF THE SHIELD DESIGN OF THE MAGNETIC SPECTROMETER BY SIMULATIONS WITH FLUKA PROGRAM",
+      "authors": "Xiaodan JIANG, Miaohua XU",
+      "institutions": [],
+      "journal": "Physics and Engineering",
+      "doi": "10.26599/phys.2022.9320130",
+      "url": "https://doi.org/10.26599/phys.2022.9320130",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Spectrometer Design",
+        "General Technology"
+      ],
+      "glyph": "spec",
+      "summary": "High energy electrons beams generated by ultrashort and ultra-intense laser through the wake field acceleration can be used to produce energetic positrons by interacting with the high Z metal targets. Both experiments and calculations show that the electron, the positron, and X-rays have small divergence angles when high energy negative electrons interact with a thin target. In view of this situation, no collimating hole is needed in the spectrometer design, and the mixed beam directly enter the magnetic field region with large gap for deflection and detection. …",
       "why": "",
       "tier": "notable",
       "pick": false,
@@ -1153,6 +1829,341 @@
       "feature": false,
       "fig": null,
       "source": "crossref"
+    },
+    {
+      "id": "10-64898-2026-12-15-774436-e9b455",
+      "date": "2026-12-17",
+      "title": "3D chemical imaging by oblique light-sheet nonlinear optical microscopy",
+      "authors": "Lee G, Kim J, Lee K, Lee J, Lee S, Kim H",
+      "institutions": [
+        "Daegu Gyeongbuk Institute of Science and Technology",
+        "Rutgers, The State University of New Jersey"
+      ],
+      "journal": "bioRxiv",
+      "doi": "10.64898/2026.12.15.774436",
+      "url": "https://doi.org/10.64898/2026.12.15.774436",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Cell Biology",
+        "Dermatology",
+        "SRS / CARS",
+        "Spectral Imaging"
+      ],
+      "glyph": "srs",
+      "summary": "Label-free, chemical-specific volumetric microscopy has been a longstanding goal in bioimaging to reveal the native three-dimensional structures and dynamics of biological systems. Light-sheet microscopy enables minimally phototoxic volumetric imaging, and the oblique light-sheet (OLS) technique improves imaging speed and sample accessibility. However, light-sheet microscopy, primarily fluorescence-based, has not extended to label-free, chemical-specific nonlinear optical microscopy (NLOM). …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "europepmc"
+    },
+    {
+      "id": "10-1002-smll-77213-7c5eaa",
+      "date": "2026-12-17",
+      "title": "Space-Confined Time-Window Engineering of MoS 2 /MoO 2 Phase Coupling for Uniform and Transferable SERS",
+      "authors": "Zhang Z, Kang Q, Fu X, Zhang S, Li H, Tan Y, Bi C, Chen X, Deng B, Li G, Hao G, Wang Y",
+      "institutions": [
+        "Zhejiang University School of Medicine",
+        "Institute for Composites Science Innovation",
+        "Inner Mongolia Metal Material Research Institute"
+      ],
+      "journal": "Small (Weinheim an der Bergstrasse, Germany)",
+      "doi": "10.1002/smll.77213",
+      "url": "https://doi.org/10.1002/smll.77213",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Environmental",
+        "SERS / TERS"
+      ],
+      "glyph": "sers",
+      "summary": "Surface-enhanced Raman scattering (SERS) is attractive for sensitive molecular detection, but conventional noble-metal substrates are limited by high cost, signal nonuniformity and poor transferability. Non-noble-metal substrates provide an alternative, yet controlling the formation and spatial distribution of active surfaces remains challenging. Herein, a space-confined CVD growth strategy regulated by the Mo foil preoxidation time window is developed to construct MoS2/MoO2 phase-coupled SERS surfaces. The preoxidized Mo foil serves as a tunable MoOx reservoir, while the face-to-face configuration with sapphire confines the local reaction environment. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "europepmc"
+    },
+    {
+      "id": "10-26434-chemrxiv-15014209-v1-f732f8",
+      "date": "2026-12-17",
+      "title": "RSPECT-MD-An automated workflow package for the generation of computational Raman spectra for experimental spectra calibration",
+      "authors": "Raja Armughan Ahmed, Akshdeep Singh, Paul Weiss, Lennart Thiele, Chongxiao Wang, Kai O. Leonhard",
+      "institutions": [
+        "RWTH Aachen University"
+      ],
+      "journal": "ChemRxiv",
+      "doi": "10.26434/chemrxiv.15014209/v1",
+      "url": "https://doi.org/10.26434/chemrxiv.15014209/v1",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Spontaneous Raman"
+      ],
+      "glyph": "raman",
+      "summary": "Computational Raman spectroscopy provides a promising approach for generating spectral information required for quantitative chemical analysis, particularly for systems where experimental reference spectra and calibration measurements are difficult to obtain. However, its practical application remains limited by complex computational workflows involving multiple independent software packages, extensive user input requirements, and substantial manual intervention. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-1080-10739149-2026-2777779-6b5790",
+      "date": "2026-12-17",
+      "title": "Identification of cocoa powder adulteration using FTIR-spectroscopy, hyperspectral image and machine learning",
+      "authors": "Dmitrii A. Metlenkin, Yu. T. Platov, Р. А. Платова, A. A. Lysenkova, I.V. Kuznetsov, S.L. Beletskiy, N. V. Linovskaya, Igor Nikolaevich Burmistrov, A. D. Koshelev, Денис Кузнецов",
+      "institutions": [
+        "Plekhanov Russian University of Economics",
+        "National University of Science and Technology",
+        "Russian Academy of Sciences"
+      ],
+      "journal": "Instrumentation Science & Technology",
+      "doi": "10.1080/10739149.2026.2777779",
+      "url": "https://doi.org/10.1080/10739149.2026.2777779",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Food & Agriculture",
+        "IR / NIR",
+        "Spectral Imaging"
+      ],
+      "glyph": "hsi",
+      "summary": "Cocoa powder is a widely used food product that is susceptible to adulteration with cheaper adulterants, such as cocoa bean shells. To address such issues, nondestructive methods like Fourier Transform Infrared (FTIR) spectroscopy and hyperspectral image in visible region (VIS-HSI) combined with multivariate analysis and machine learning are relevant. Spectral data were collected by FTIR-spectrometer and hyperspectral camera. Samples included pure cocoa powder, pure cocoa bean shell, and their mixtures at low concentrations from 1 to 10% wt. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-1126-science-aej8867-53a38d",
+      "date": "2026-12-17",
+      "title": "Strongly coupled ultracompressed self-cavity plasmon polaritons at millikelvin temperatures",
+      "authors": "Luojia Zhang, Andrew T. Pierce, Xuepeng Wang, Simon Reinhardt, Kenji Watanabe, Takashi Taniguchi, Kin Fai Mak, Jie Shan, Debanjan Chowdhury, Valla Fatemi",
+      "institutions": [
+        "Cornell University",
+        "Max Planck Institute for the Structure and Dynamics of Matter",
+        "National Institute for Materials Science"
+      ],
+      "journal": "Science",
+      "doi": "10.1126/science.aej8867",
+      "url": "https://doi.org/10.1126/science.aej8867",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Materials",
+        "THz & Low-Frequency",
+        "General Technology"
+      ],
+      "glyph": "thz",
+      "summary": "van der Waals heterostructures exhibit self-cavity resonances from subterahertz to terahertz frequencies and thus offer an attractive route toward cavity-modified phases of matter. Spectroscopy of such systems requires high frequency resolution at millikelvin temperatures, which is extremely challenging with existing methods. In this work, we demonstrate a platform for realizing and probing such systems. Superconducting layers define self-cavity structures with electromagnetic volume compression ranging from 10 7 to 10 10. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-1145-3837867-7a77e1",
+      "date": "2026-12-17",
+      "title": "Fine-Grained Information Guided Super-Resolution for Mural Hyperspectral Image",
+      "authors": "Shuxin Zheng, Yanan Liu, Kangjian He, Hongbing Dai, Siqi He, Dan Xu",
+      "institutions": [
+        "Yunnan University",
+        "Lijiang Culture and Tourism College"
+      ],
+      "journal": "Journal on Computing and Cultural Heritage",
+      "doi": "10.1145/3837867",
+      "url": "https://doi.org/10.1145/3837867",
+      "oa": true,
+      "license": "CC BY",
+      "categories": [
+        "Art & Heritage",
+        "Environmental",
+        "Spectral Imaging"
+      ],
+      "glyph": "hsi",
+      "summary": "Hyperspectral image (HSI) supports non-invasive pigment analysis and digital restoration of ancient murals, yet its spatial resolution is fundamentally constrained by acquisition hardware and fragile heritage environments. Existing hyperspectral super-resolution (SR) approaches are largely developed for remote sensing imagery and assume homogeneous textures, linear spectral mixtures, and large-scale training data. These assumptions do not hold for mural imagery, where fine brushstroke details coexist with smooth plaster substrates and mineral pigments exhibit nonlinear spectral mixing. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-1002-admt-71561-ff460f",
+      "date": "2026-12-17",
+      "title": "Plasmonic Optical Fibers With Local Photothermal Properties by Multimaterial Extrusion Printing",
+      "authors": "Zahra Kafrashian, Jun Feng, Selim Basaran, Peter Rogin, Peter W. de Oliveira, Tobias Kraus, Samuel Pearson, Aránzazu del Campo",
+      "institutions": [
+        "INM – Leibniz Institute for New Materials Saarbrücken Germany",
+        "Chemistry Department Saarland University Saarbrücken Germany"
+      ],
+      "journal": "Advanced Materials Technologies",
+      "doi": "10.1002/admt.71561",
+      "url": "https://doi.org/10.1002/admt.71561",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Materials",
+        "Photothermal IR"
+      ],
+      "glyph": "mip",
+      "summary": "Photothermal therapies require light delivery inside the body and a photothermal material that converts light into a local temperature change. Light transport and photothermal conversion inside the body are usually performed with different devices. This article presents hydrogel optical waveguides with an integrated, spatially defined, photothermal function. Using multimaterial extrusion printing, we fabricate core‐cladding optical fibers with alternating waveguiding and plasmonic functions along their length. We use Pluronic diacrylate‐based inks with adjustable optical properties. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-3390-s26248002-e356b9",
+      "date": "2026-12-17",
+      "title": "Beyond Predictive Accuracy: A Claim-Level Evidence Framework for Non-Imaging NIR Sensing in Food Authentication and Quality Control",
+      "authors": "Alessia Lazzaro, Mariateresa Russo, Massimo Merenda",
+      "institutions": [
+        "University Mediterranea of Reggio Calabria",
+        "Spin-Off of the University Mediterranea of Reggio Calabria"
+      ],
+      "journal": "Sensors",
+      "doi": "10.3390/s26248002",
+      "url": "https://doi.org/10.3390/s26248002",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Food & Agriculture",
+        "IR / NIR"
+      ],
+      "glyph": "ir",
+      "summary": "Near-infrared (NIR) spectroscopy supports rapid food authentication and quality control. The interpretation of predictive performance depends on the optical properties of the matrix, the independence of experimental units, and the conditions tested during validation. This structured critical review examines 84 original studies on non-imaging NIR and Vis–NIR sensing across honey, edible oils, powdered products, dairy products, and fruits and fruit products. A focused appraisal of 17 analytical claims from 16 publications compares validation designs through two complementary dimensions: methodological Evidence Strength and cumulative Deployment-Readiness Levels (DRL). …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1049-ipr2-70542-f5c477",
+      "date": "2026-12-17",
+      "title": "Hyperspectral Time Delay and Integration Imaging With Coded Measurements and Low‐Complexity Calibration",
+      "authors": "Shuangshuang Liu, Leijun Zheng, Yuqi Jiang, Qile Zhao, Tianyi Mao",
+      "institutions": [
+        "College of Automation Nanjing University of Posts and Telecommunications Nanjing China",
+        "Chongqing Optoelectronics Research Institute Chongqing China",
+        "Department of Automation Tsinghua University Beijing China"
+      ],
+      "journal": "IET Image Processing",
+      "doi": "10.1049/ipr2.70542",
+      "url": "https://doi.org/10.1049/ipr2.70542",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Art & Heritage",
+        "Spectral Imaging"
+      ],
+      "glyph": "hsi",
+      "summary": "Push‐broom hyperspectral imagers are fundamentally constrained by the trade‐off between spatial resolution and signal‐to‐noise ratio (SNR), because conventional dispersive architectures cannot directly exploit Time‐Delay Integration (TDI), which is typically used to improve SNR in orbital scanning scenarios. This manuscript proposes a coded hyperspectral TDI framework that enables multi‐stage charge accumulation without changing the original optical configuration. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-48550-arxiv-2612-29098-90de0f",
+      "date": "2026-12-17",
+      "title": "Using gauge freedom to remove spurious resonances in path-integral simulations of vibrational spectra in condensed-phase systems",
+      "authors": "J. Amira Geuther, Jeremy O. Richardson",
+      "institutions": [],
+      "journal": "arXiv (preprint)",
+      "doi": "10.48550/arxiv.2612.29098",
+      "url": "https://arxiv.org/abs/2612.29098",
+      "oa": true,
+      "license": "",
+      "categories": [
+        "Materials"
+      ],
+      "glyph": "raman",
+      "summary": "Ring-polymer molecular dynamics (RPMD) is a widely used method for modeling nuclear quantum effects in complex molecular systems. However, vibrational spectra computed with RPMD are frequently corrupted by unphysical peak splitting when ring-polymer normal modes come into resonance with physical vibrations. A partial solution has been offered by thermostatting the internal modes, which suppresses these splittings. However, it does so at the expense of broadening spectral lines. Here, we show that there is a gauge freedom in the path-integral dynamics that allows us to systematically shift the internal modes away from physical frequencies. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "arxiv"
+    },
+    {
+      "id": "10-48550-arxiv-2612-28632-857288",
+      "date": "2026-12-17",
+      "title": "High-resolution rovibrational structure of 3-ring polycyclic aromatic hydrocarbons in the long-wave mid-infrared: Acenaphthene, acenaphthylene, and fluorene",
+      "authors": "Negar Baradaran, Meijun Zou, Tanay Nambiar, Alan Chang, Dominik Charczun, Kevin F. Lee, Martin E. Fermann, Marissa L. Weichman",
+      "institutions": [],
+      "journal": "arXiv (preprint)",
+      "doi": "10.48550/arxiv.2612.28632",
+      "url": "https://arxiv.org/abs/2612.28632",
+      "oa": true,
+      "license": "",
+      "categories": [
+        "General Technology"
+      ],
+      "glyph": "raman",
+      "summary": "We report long-wave mid-infrared absorption spectra of the 3-ring polycyclic aromatic hydrocarbons (PAHs) acenaphthene, acenaphthylene, and fluorene. We utilize the high resolution, high sensitivity, and broad spectral bandwidth of cavity-enhanced frequency comb spectroscopy (CE-FCS) to resolve the rovibrational structure of these molecules near 7 μm. We combine CE-FCS with cryogenic buffer gas cooling to alleviate the spectral congestion that can plague large molecules at room temperature. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "arxiv"
+    },
+    {
+      "id": "10-48550-arxiv-2612-28527-af9d43",
+      "date": "2026-12-17",
+      "title": "Mode-Selective Raman Polarization Switching in the Layered Mott Insulator VOCl",
+      "authors": "Chinmay K. Mohanty, Igor Antoniazzi, Tomasz Wożniak, Katarzyna Olkowska-Pucko, Jakub Iwański, Iva Plutnarová, Amit S. Pawbake, Zdenek Sofer, Andrzej Wysmołek, Adam Babiński, Clément Faugeras, Maciej R. Molas",
+      "institutions": [],
+      "journal": "arXiv (preprint)",
+      "doi": "10.48550/arxiv.2612.28527",
+      "url": "https://arxiv.org/abs/2612.28527",
+      "oa": true,
+      "license": "",
+      "categories": [
+        "General Technology"
+      ],
+      "glyph": "raman",
+      "summary": "Optical resonances offer a route to tailoring polarization-dependent light-matter interactions in anisotropic layered materials. Here, we demonstrate mode-selective Raman polarization switching in the layered Mott insulator VOCl. Tuning the excitation energy switches the dominant polarization direction of the Ag1 phonon by nearly 90° between 1.96 and 2.21 eV and that of the Ag3 phonon between 2.21 and 2.41 eV, whereas the Ag2 mode retains its preferred orientation. Optical absorption measurements and complex Raman-tensor analysis indicate that these distinct switching intervals are consistent with mode-dependent coupling to anisotropic electronic resonances. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "arxiv"
+    },
+    {
+      "id": "10-48550-arxiv-2612-28451-12e268",
+      "date": "2026-12-17",
+      "title": "Directional spectroscopy of quantum Hall edge correlations",
+      "authors": "Eugene V. Sukhorukov",
+      "institutions": [],
+      "journal": "arXiv (preprint)",
+      "doi": "10.48550/arxiv.2612.28451",
+      "url": "https://arxiv.org/abs/2612.28451",
+      "oa": true,
+      "license": "",
+      "categories": [
+        "General Technology"
+      ],
+      "glyph": "raman",
+      "summary": "We propose a spectrometer of quantum Hall edge correlations based on mean electrical currents through two spatially separated weak tunneling contacts. Interchanging a biased injector and an unbiased detector probes downstream and upstream propagation at fixed magnetic field. For a local Abelian edge model, we calculate the remote currents at fourth order in the tunneling amplitudes. With known charge and temperature, local and directional currents determine the tunneling scaling dimension and exchange angle of a dominant quasiparticle. When propagation delays are unresolved, the difference and sum of the directional responses separate the sine and cosine dependence on the angle. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "arxiv"
     },
     {
       "id": "10-1007-s12161-026-03408-x-b39f32",
@@ -2476,6 +3487,232 @@
       "source": "arxiv"
     },
     {
+      "id": "10-1016-j-bios-2026-119521-ff4d22",
+      "date": "2026-12-16",
+      "title": "Histidine-enhanced spherical nucleic acid enzyme combined with WGAN for accurate hydrogen peroxide quantification",
+      "authors": "Shi L, Zhang H, Peng M, Li X, Cheng Z, Zhou X, Wang N, Zeng Q, Zhang D, Chen X",
+      "institutions": [
+        "Xidian University",
+        "Guangzhou Institute of Technology"
+      ],
+      "journal": "Biosensors & bioelectronics",
+      "doi": "10.1016/j.bios.2026.119521",
+      "url": "https://doi.org/10.1016/j.bios.2026.119521",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Neurology",
+        "SERS / TERS",
+        "Data Analysis & AI"
+      ],
+      "glyph": "sers",
+      "summary": "Hydrogen peroxide (H2O2) is a crucial reactive oxygen species whose highly sensitive and selective detection is essential for disease diagnosis and healthcare. Surface-enhanced Raman spectroscopy (SERS) provides fingerprint-level spectral information with high selectivity, but H2O2 quantification in biological matrices remains challenging. Especially at low concentrations, the H2O2-related Raman signal is weak and further obscured by nonspecific spectral and matrix backgrounds, compromising quantitative stability and accuracy. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "europepmc"
+    },
+    {
+      "id": "10-1016-j-bios-2026-119523-8db778",
+      "date": "2026-12-16",
+      "title": "Screening and diagnosis of bladder cancer based on SERS fingerprinting of urine supernatant and sediment",
+      "authors": "Cao S, Qu L, Lu L, Yuan J, Ding X, Sang J, Wang J, Yang Z, Zha X, Guo Y, Weng X, Chen W, Fan L, Zong M",
+      "institutions": [
+        "Shanghai East Hospital",
+        "Renmin Hospital of Wuhan University"
+      ],
+      "journal": "Biosensors & bioelectronics",
+      "doi": "10.1016/j.bios.2026.119523",
+      "url": "https://doi.org/10.1016/j.bios.2026.119523",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Nephrology",
+        "Oncology",
+        "SERS / TERS",
+        "Data Analysis & AI"
+      ],
+      "glyph": "sers",
+      "summary": "Bladder cancer (BC) is one of the most common malignant tumors of the urinary system. Early screening and accurate diagnosis are of great clinical significance for delaying disease progression and preserving bladder function. Surface-enhanced Raman spectroscopy (SERS), as a highly sensitive and non-invasive molecular analysis technique, can provide characteristic molecular fingerprints reflecting the overall metabolic state of biological samples. In this study, we employed an ordered Au NanoBowl Array SERS substrate for all analyses. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "europepmc"
+    },
+    {
+      "id": "10-26434-chemrxiv-15014179-v1-0e00b5",
+      "date": "2026-12-16",
+      "title": "Can Bicarbonate Mimic Drying in the Raman Spectrum of Sustainion X37-50? A DFT Study",
+      "authors": "Srikanth Ponnada",
+      "institutions": [],
+      "journal": "ChemRxiv",
+      "doi": "10.26434/chemrxiv.15014179/v1",
+      "url": "https://doi.org/10.26434/chemrxiv.15014179/v1",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Spontaneous Raman"
+      ],
+      "glyph": "raman",
+      "summary": "Can replacing hydroxide with bicarbonate make a hydrated ionomer look drier in a Raman spectrum? We used density functional theory to compare Sustainion fragments containing hydroxide or bicarbonate with two or four explicit waters per cation. In the 2500-3800 cm-1 region, four-water bicarbonate was closer to four-water hydroxide than to two-water hydroxide in both spectral shape and integrated area across eight processing settings. At 532 nm and a Gaussian full width at half maximum of 20 cm-1, the two-water hydroxide area was 3.70% smaller than its four-water reference. At four waters, the difference between bicarbonate and hydroxide was only 0.41%. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-48550-arxiv-2612-26969-c85428",
+      "date": "2026-12-16",
+      "title": "A Hybrid Lightweight DNN Framework for Artificial Degreening Detection in Lemons Leveraging Hyperspectral Imaging",
+      "authors": "Neha Naik, Narayan Vetrekar, R. S. Gad, Raghavendra Ramachandra",
+      "institutions": [],
+      "journal": "arXiv",
+      "doi": "10.48550/arxiv.2612.26969",
+      "url": "https://doi.org/10.48550/arxiv.2612.26969",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Food & Agriculture",
+        "Neurology",
+        "Spectral Imaging",
+        "Data Analysis & AI"
+      ],
+      "glyph": "hsi",
+      "summary": "Artificial degreening is used in the fruit supply chain to modify peel colour, raising concerns about the reliability of visual inspection for distinguishing naturally and artificially degreened fruits. In lemons, surface appearance alone may not reveal subtle differences associated with degreening treatments, highlighting the need for reliable, non-destructive approaches. This study presents a hyperspectral imaging-based framework for distinguishing naturally and artificially degreened lemons. A customized hyperspectral imaging system was developed to acquire surface reflectance images across 23 narrow spectral bands spanning 500-720 nm. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-48550-arxiv-2612-25868-11e7c4",
+      "date": "2026-12-16",
+      "title": "Hyperspectral Image Restoration with Co-Regularization of Frequency-Specialized Diffusion and Adaptive Graph Group Sparsity",
+      "authors": "Yifan Cai, Ting Wei Hu, Zhe Li, Jinchao Feng, Xiaobin Zhao, Nanrun Zhou, Ran Tao",
+      "institutions": [
+        "Beijing University of Technology"
+      ],
+      "journal": "arXiv",
+      "doi": "10.48550/arxiv.2612.25868",
+      "url": "https://doi.org/10.48550/arxiv.2612.25868",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Spectral Imaging",
+        "Data Analysis & AI"
+      ],
+      "glyph": "hsi",
+      "summary": "Combination of handcrafted prior and diffusion model have shown promising prospects for restoring hyperspectral images (HSIs) corrupted by mixed noises, such as Gaussian, stripe, and impulse noise. However, image loss and noise residue remain a challenge. For better noise removal and image preservation, a frequency-specialized diffusion and adaptive graph group sparsity co-regularized HSI restoration method (FSD-AG2S) is proposed under subspace decomposition. Specifically, an efficient frequency-specialized diffusion strategy is proposed by performing frequency-specialized diffusion on all wavelet components of the coefficient tensor of an HSI. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-48550-arxiv-2612-26066-8d01fe",
+      "date": "2026-12-16",
+      "title": "Information-centric photonics for spectroscopic intelligence",
+      "authors": "Chunhui Yao, Hao Deng, Jie Ma, Kunyu Wu, Kaihuai Yao, Yang Shi, Lingzhi Luo, Ting Yan, Liang Ming, Yuxiao Ye, Daping P. Chu, Ian H. White, Richard V. Penty, Tawfique Hasan, Qixiang Cheng",
+      "institutions": [
+        "University of Cambridge",
+        "University of Bath"
+      ],
+      "journal": "arXiv",
+      "doi": "10.48550/arxiv.2612.26066",
+      "url": "https://doi.org/10.48550/arxiv.2612.26066",
+      "oa": true,
+      "license": "",
+      "categories": [
+        "Photoacoustic",
+        "General Technology",
+        "Reviews"
+      ],
+      "glyph": "pas",
+      "summary": "The rise of data-driven research and engineering calls for sensing technologies to continuously acquire real-world information at both speed and scale. Spectroscopic sensors have undergone steady miniaturization; however, their development remains dominated by conventional static metrics, whereas numerous applications demand dynamic spectral-data productivity to uncover insights beyond individual measurements. Here, we redefine the design philosophy of spectroscopic sensing from an information-centric perspective and, accordingly, propose an all-optical physics-native Fourier engine (APFE). …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-48550-arxiv-2612-27551-7fe2e4",
+      "date": "2026-12-16",
+      "title": "An EPR/ENDOR/DNP spectrometer with arbitrary waveform generators for shaped microwave and radiofrequency pulses",
+      "authors": "Julian Stropp, Nino Wili, Hugo Karas, Philipp Pestlin, Andrin Doll, Niels Chr. Nielsen, Gunnar Jeschke, Daniel Klose",
+      "institutions": [],
+      "journal": "arXiv (preprint)",
+      "doi": "10.48550/arxiv.2612.27551",
+      "url": "https://arxiv.org/abs/2612.27551",
+      "oa": true,
+      "license": "",
+      "categories": [
+        "General Technology"
+      ],
+      "glyph": "raman",
+      "summary": "We present the open design and implementation of an X-/Q-band pulse EPR/ENDOR/DNP spectrometer based on arbitrary waveform generators (AWGs) for both microwave (MW) and radiofrequency (RF) pulse generation. The dual-AWG architecture enables optimal control of electron and nuclear spins through shaped pulses in arbitrary pulse sequences, method development and state-of-the-art pulse electron paramagnetic resonance (EPR), electron-nuclear double resonance (ENDOR) and dynamic nuclear polarization (DNP) experiments. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "arxiv"
+    },
+    {
+      "id": "10-48550-arxiv-2612-27550-1b702f",
+      "date": "2026-12-16",
+      "title": "A proton spectrometer for high-repetition-rate inertial fusion energy experiments",
+      "authors": "S. B. Reeve, X. Vaisseau, N. R. Schwartz, C. W. Wink, T. E. Evans, S. G. Dannhoff, M. Gatu Johnson, J. A. Frenje",
+      "institutions": [],
+      "journal": "arXiv (preprint)",
+      "doi": "10.48550/arxiv.2612.27550",
+      "url": "https://arxiv.org/abs/2612.27550",
+      "oa": true,
+      "license": "",
+      "categories": [
+        "Materials",
+        "General Technology"
+      ],
+      "glyph": "raman",
+      "summary": "A conceptual design of an active proton spectrometer intended for high-repetition-rate inertial fusion energy experiments is presented. The design builds on the Wedge Range Filter spectrometer by replacing the passive CR-39 detector with a segmented semiconductor detector positioned behind an aluminium wedge. The energy-dependent proton transmission through the varying wedge thickness produces a spatial distribution of integrated strip signals from which the incident spectrum can be reconstructed. The concept was evaluated using SRIM energy-loss calculations and Geant4 simulations, and considerations of detector geometry, spectral unfolding, and background response are discussed. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "arxiv"
+    },
+    {
+      "id": "10-48550-arxiv-2612-27519-f47cc2",
+      "date": "2026-12-16",
+      "title": "Electron localization and near-infrared absorption in WO3-x thin films",
+      "authors": "Hao Chen, Matteo Borghesi, Marco Faverzani, Alessandro Chiasera, Stefano Varas, Lara Pätzold, Petra Becker, Julia Küspert, Alessandro Puri, Paolo Biagioni, Christoph J. Sahle, Francesco d'Acapito, Markus Grüninger, Silvia Maria Pietralunga, Marco Moretti Sala",
+      "institutions": [],
+      "journal": "arXiv (preprint)",
+      "doi": "10.48550/arxiv.2612.27519",
+      "url": "https://arxiv.org/abs/2612.27519",
+      "oa": true,
+      "license": "",
+      "categories": [
+        "Environmental",
+        "Materials",
+        "IR / NIR"
+      ],
+      "glyph": "ir",
+      "summary": "We investigate the relationship between local electronic structure and near-infrared (NIR) absorption in amorphous and polycrystalline WO3-x thin films using X-ray diffraction, W L3-edge resonant inelastic X-ray scattering (RIXS), X-ray absorption spectroscopy (XAS), and optical spectroscopy. The RIXS maps resolve low-energy d--d excitations and higher-energy ligand-to-metal charge-transfer features. Reproducing these maps by constrained non-negative matrix factorization requires a third spectral contribution, tentatively associated with W5+-like environments, in addition to the measured WO2 and WO3 references for W4+- and W6+-like environments. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "arxiv"
+    },
+    {
       "id": "10-1063-5-0360133-ec08d8",
       "date": "2026-12-15",
       "title": "Absolute stimulated Raman scattering at densities below quarter critical",
@@ -3791,6 +5028,59 @@
       "feature": false,
       "fig": null,
       "source": "arxiv"
+    },
+    {
+      "id": "10-48550-arxiv-2612-25525-afc76b",
+      "date": "2026-12-15",
+      "title": "Self-heating monitoring in nanofiber via Brillouin scattering",
+      "authors": "Simon Colombel, Maxime Zerbib, Sylvie Lebrun, Kien Phan Huy, Jérôme Salvi, Jean‐Charles Beugnot",
+      "institutions": [
+        "Centre National de la Recherche Scientifique",
+        "Franche-Comté Électronique Mécanique Thermique et Optique - Sciences et Technologies",
+        "Université Marie et Louis Pasteur"
+      ],
+      "journal": "arXiv",
+      "doi": "10.48550/arxiv.2612.25525",
+      "url": "https://doi.org/10.48550/arxiv.2612.25525",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Brillouin"
+      ],
+      "glyph": "brillouin",
+      "summary": "We quantify light-induced heating in tapered silica optical fibers using Brillouin scattering measurements to assess self-heating. The absorption of light in a subwavelength optical waveguide increases the temperature. For two nanofibers (NF) with a diameter of 950 nm (corresponding to a reduced optical effective area), continuous-wave (CW) laser excitation at 95 mW produces an estimated temperature increase of 1 K. By using Brillouin backscattering, we clearly observe the threshold at which the pump power induces an increase in temperature in the waveguide. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-26477-jbcd-v38i4-4408-b165b0",
+      "date": "2026-12-15",
+      "title": "Pomegranate peel powder nanoparticles as reinforcement in 3D-printed denture base resin: mechanical and surface characterization",
+      "authors": "Doaa S. Abdul Hassan, Thekra Ismael Hamad, Zuryati Ab‐Ghani",
+      "institutions": [
+        "University of Baghdad",
+        "Universiti Sains Malaysia"
+      ],
+      "journal": "Journal of Baghdad College of Dentistry",
+      "doi": "10.26477/jbcd.v38i4.4408",
+      "url": "https://doi.org/10.26477/jbcd.v38i4.4408",
+      "oa": true,
+      "license": "CC BY",
+      "categories": [
+        "Biomechanics",
+        "General Technology"
+      ],
+      "glyph": "raman",
+      "summary": "Background: The mechanical properties of three-dimensional printed resin containing pomegranate peel powder nanoparticles (PPP NPs) as a plant-based filler for denture base resins are not clear. Objectives: To evaluate the mechanical and surface effects of the addition of PPP NPs in a 3D printed denture base resin. Materials and Methods: In this in vitro study, specimens were printed at a 0° build orientation and a 50-µm layer thickness from resin containing 0, 0.5, or 1.0 wt% PPP NPs (n = 10 per group per mechanical test). Flexural strength, impact strength, and Shore D hardness were measured. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
     },
     {
       "id": "10-1021-acsami-6c19958-6312b5",
@@ -5975,6 +7265,52 @@
       "source": "openalex"
     },
     {
+      "id": "10-3724-co-2026-0015-2ccf4c",
+      "date": "2026-12-11",
+      "title": "Physics-driven mid-wave infrared spectral compressed encoding and reconstruction",
+      "authors": "Lu-yang WANG, Jing-qiu LIANG, Bai-xuan ZHAO, Hai-tao NIE, Yu-peng CHEN, Ying-ze ZHAO, Kai-feng ZHENG, Yu-xin QIN, Wei-biao WANG, Yu LIU, Zi-zheng LI, Jin-guang LV",
+      "institutions": [],
+      "journal": "Chinese Optics",
+      "doi": "10.3724/co.2026-0015",
+      "url": "https://doi.org/10.3724/co.2026-0015",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "General Technology"
+      ],
+      "glyph": "raman",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-3724-co-en-2026-0008-64be36",
+      "date": "2026-12-11",
+      "title": "Integrated opto-mechanical-thermal optimization and analysis of an all-aluminum space imaging spectrometer",
+      "authors": "Dan-heng HUANG, Zong-xuan LI, Shu-hui REN, Yu-lin HE, Pearachad CHARTSIRIWATTANA, Jiu-xin NING, Dong-hui YU",
+      "institutions": [],
+      "journal": "Chinese Optics",
+      "doi": "10.3724/co.en-2026-0008",
+      "url": "https://doi.org/10.3724/co.en-2026-0008",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Spectral Imaging",
+        "General Technology"
+      ],
+      "glyph": "hsi",
+      "summary": "",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
       "id": "10-1180-mgm-2026-10267-a63f92",
       "date": "2026-12-10",
       "title": "Geochemical constraints on the formation of rare-earth vanadates in phosphatic microenvironments: Insights from the second occurrence of anningite-(Ce)",
@@ -6031,6 +7367,31 @@
       "feature": false,
       "fig": null,
       "source": "crossref"
+    },
+    {
+      "id": "10-2174-0115734110537962261201172544-e6e63f",
+      "date": "2026-12-10",
+      "title": "Multi-Analytical Investigation of Gem-Quality Monocrystalline Rhodonite: Chemical Composition and Color Genesis",
+      "authors": "Yu Zhang, Liyan He, Junhong Chen",
+      "institutions": [
+        "Guangzhou City University of Technology"
+      ],
+      "journal": "Current Analytical Chemistry",
+      "doi": "10.2174/0115734110537962261201172544",
+      "url": "https://doi.org/10.2174/0115734110537962261201172544",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Spontaneous Raman",
+        "IR / NIR"
+      ],
+      "glyph": "ir",
+      "summary": "Objective: This study aims to establish the gemological, chemical and spectroscopic characteristics of gem-quality monocrystalline rhodonite and, in particular, to clarify the origin of its pink to rose-red color by determining the valence states of the lattice manganese and relating them to the optical absorption behavior. Methods: Four gem-quality monocrystalline rhodonite samples from Minas Gerais, Brazil, were characterized using conventional gemological testing, FTIR and Raman spectroscopy, UV-Vis spectroscopy, electron probe microanalysis (EPMA), and X-ray photoelectron spectroscopy (XPS Results: The samples are pink to rose-red, with refractive indices of 1.722-1.738 and densities of …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
     },
     {
       "id": "10-2139-ssrn-7773463-1a25f3",
@@ -6109,6 +7470,34 @@
         "credit": "Journal cover · Nano Research"
       },
       "source": "crossref"
+    },
+    {
+      "id": "10-1109-jstars-2026-3760333-95f2f5",
+      "date": "2026-12-03",
+      "title": "ESGDA: Endmember Subspace-Guided Label-Scarce Domain Adaptation for Spectral Super-Resolution",
+      "authors": "Ana Lomashvili, Martin Hermann Paul Fuchs, Protim Bhattacharjee, Begüm Demir",
+      "institutions": [
+        "Berlin Institute for the Foundations of Learning and Data",
+        "Technische Universität Berlin"
+      ],
+      "journal": "IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing",
+      "doi": "10.1109/jstars.2026.3760333",
+      "url": "https://doi.org/10.1109/jstars.2026.3760333",
+      "oa": true,
+      "license": "CC BY",
+      "categories": [
+        "Neurology",
+        "Spectral Imaging",
+        "Data Analysis & AI"
+      ],
+      "glyph": "hsi",
+      "summary": "The rich spectral information provided by hyperspectral images (HSIs) is essential for a wide range of remote sensing (RS) applications. However, their acquisition is limited by the small number of costly imaging sensors with narrow swaths and long revisit intervals, resulting in sparse coverage. In contrast, multispectral images (MSIs) are acquired systematically over the entire land surface with revisit times of a few days, yet they lack fine spectral detail. Learning-based spectral superresolution (SSR) aims at reconstructing HSIs from MSIs by leveraging deep neural networks and has attracted significant attention in recent years. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
     },
     {
       "id": "10-1016-j-saa-2026-129317-245362",
@@ -7329,6 +8718,220 @@
       "source": "crossref"
     },
     {
+      "id": "10-1002-jbio-70421-7b42b2",
+      "date": "2026-12-01",
+      "title": "Time-Dependent Study of Antimicrobial Resistance Progression Analyses in Staphylococcus aureus Based on FTIR Spectroscopy",
+      "authors": "Barrera Patiño CP, Soares JM, Blanco KC, Bagnato VS",
+      "institutions": [
+        "São Carlos Institute of Physics",
+        "Texas A&M University"
+      ],
+      "journal": "Journal of biophotonics",
+      "doi": "10.1002/jbio.70421",
+      "url": "https://doi.org/10.1002/jbio.70421",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Bacteriology",
+        "IR / NIR",
+        "Data Analysis & AI"
+      ],
+      "glyph": "ir",
+      "summary": "Time-dependent antimicrobial resistance (AMR) progression may reveal information beyond static susceptibility measurements. We investigated AMR evolution in Staphylococcus aureus using Fourier transform infrared spectroscopy and unsupervised multivariate analysis. Representative antibiotic-time spectral profiles were analyzed by principal component analysis (PCA) within carbohydrate-, protein-, and fatty-acid-associated intervals. PCA trajectories showed antimicrobial and interval dependent differences in the magnitude, direction, continuity, and redirection of spectral displacement over time. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "europepmc"
+    },
+    {
+      "id": "10-1016-j-meaene-2026-100120-446b2e",
+      "date": "2026-12-01",
+      "title": "Infrared thermometry for mildly turbulent premixed hydrogen and hydrogen/methane flames",
+      "authors": "Florian J. Bauer, Shuguo Shi, Sebastian R. Faderl, Phillipp A.B. Braeuer, Stefan Will, Andreas M. Dreizler",
+      "institutions": [
+        "Friedrich-Alexander-Universität Erlangen-Nürnberg",
+        "Technische Universität Darmstadt"
+      ],
+      "journal": "Measurement: Energy",
+      "doi": "10.1016/j.meaene.2026.100120",
+      "url": "https://doi.org/10.1016/j.meaene.2026.100120",
+      "oa": true,
+      "license": "CC BY",
+      "categories": [
+        "General Technology"
+      ],
+      "glyph": "raman",
+      "summary": "With increasing efforts to decarbonize combustion-based industries, non-invasive temperature measurements in unsteady premixed hydrogen flames and hydrogen/methane mixtures become essential for developing advanced energy technologies. In this work, we expanded and evaluated the concept of a passive infrared (IR) emission sensor by investigating several lean 1 kW flames operated with different equivalence ratios and fuel mixtures. A comparison between Raman/Rayleigh spectroscopy as an established reference thermometry methodology and the IR ratiometry is presented showing minimal deviations in the observed temperature distributions for fully burned conditions. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-1016-j-saa-2026-129366-b5c792",
+      "date": "2026-12-01",
+      "title": "Investigation of plasmon-driven reactions of p-substituted benzenethiols using surface-enhanced Raman spectroscopy",
+      "authors": "Łukasz Gutowski, Malwina Liszewska, Bartłomiej J. Jankiewicz",
+      "institutions": [],
+      "journal": "Spectrochimica Acta Part A: Molecular and Biomolecular Spectroscopy",
+      "doi": "10.1016/j.saa.2026.129366",
+      "url": "https://doi.org/10.1016/j.saa.2026.129366",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "SERS / TERS"
+      ],
+      "glyph": "sers",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1016-j-jhazmat-2026-144555-a5ae6e",
+      "date": "2026-12-01",
+      "title": "A practical Raman spectroscopy-based framework for single-particle analysis of small microplastics (1–5 μm) and nanoplastics (200–1000nm) in environmental samples",
+      "authors": "Kwanyoung Ko, Hayoung Yoo, Uijeong Park, Jiwon Kong, Min-Young Chae, Chi-hwan Chun",
+      "institutions": [],
+      "journal": "Journal of Hazardous Materials",
+      "doi": "10.1016/j.jhazmat.2026.144555",
+      "url": "https://doi.org/10.1016/j.jhazmat.2026.144555",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Environmental",
+        "Food & Agriculture",
+        "Spontaneous Raman"
+      ],
+      "glyph": "raman",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1016-j-saa-2026-129359-26326b",
+      "date": "2026-12-01",
+      "title": "A multi-scheme cross-validation and multi-method change-point consensus framework for ATR-FTIR discrimination and maturation-transition mapping of Aurantii fructus Immaturus and Aurantii fructus",
+      "authors": "Yan-Zhi Ding, Zhi-Qin Yu, Yi Le, Shi-Huan Zhou, Shi-Jie Wu, Jing Yang, Jin Zhou",
+      "institutions": [],
+      "journal": "Spectrochimica Acta Part A: Molecular and Biomolecular Spectroscopy",
+      "doi": "10.1016/j.saa.2026.129359",
+      "url": "https://doi.org/10.1016/j.saa.2026.129359",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "IR / NIR"
+      ],
+      "glyph": "ir",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1016-j-jacomc-2026-100371-bfb765",
+      "date": "2026-12-01",
+      "title": "Fourier transform infrared spectroscopy of silicon nitride thin films deposited by PECVD",
+      "authors": "I. Guler",
+      "institutions": [],
+      "journal": "Journal of Alloys and Compounds Communications",
+      "doi": "10.1016/j.jacomc.2026.100371",
+      "url": "https://doi.org/10.1016/j.jacomc.2026.100371",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Materials",
+        "IR / NIR"
+      ],
+      "glyph": "ir",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1016-j-snb-2026-141450-360ca9",
+      "date": "2026-12-01",
+      "title": "Non-invasive auxiliary evaluation of red blood cell survival using an integrated exhaled CO spectrometer",
+      "authors": "Xiyue Wang, Renyu Li, Meifang Yu, Jie Shao",
+      "institutions": [],
+      "journal": "Sensors and Actuators B: Chemical",
+      "doi": "10.1016/j.snb.2026.141450",
+      "url": "https://doi.org/10.1016/j.snb.2026.141450",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "General Technology"
+      ],
+      "glyph": "raman",
+      "summary": "",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1016-j-neucom-2026-136057-3d979b",
+      "date": "2026-12-01",
+      "title": "Hyperspectral Open Set Classification Based on Hierarchical Reconstruction and Adaptive Prototype Collaborative Learning",
+      "authors": "Tuo Xu, Yuefan Du, Xi Yang, Lei Shi, Liying Yang, Zhaoyan Mou",
+      "institutions": [],
+      "journal": "Neurocomputing",
+      "doi": "10.1016/j.neucom.2026.136057",
+      "url": "https://doi.org/10.1016/j.neucom.2026.136057",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Spectral Imaging"
+      ],
+      "glyph": "hsi",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1109-tgrs-2026-3758133-a85749",
+      "date": "2026-11-27",
+      "title": "Cross Domain Hyperspectral Image Classification via Partial Domain Adaptation",
+      "authors": "Biqi Wang, Yang Xu, Zebin Wu, Qixuan Wang, Zhihui Wei",
+      "institutions": [
+        "Nanjing University of Posts and Telecommunications",
+        "Nanjing University of Science and Technology",
+        "Nanjing University of Information Science and Technology"
+      ],
+      "journal": "IEEE Transactions on Geoscience and Remote Sensing",
+      "doi": "10.1109/tgrs.2026.3758133",
+      "url": "https://doi.org/10.1109/tgrs.2026.3758133",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Spectral Imaging"
+      ],
+      "glyph": "hsi",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
       "id": "10-1109-jstars-2026-3757573-bd529b",
       "date": "2026-11-25",
       "title": "Cross-Scene Hyperspectral Image Classification Based on Frequency-Spatial Two-Stage Domain Mixing",
@@ -7381,6 +8984,29 @@
       "source": "openalex"
     },
     {
+      "id": "10-3724-co-2026-0144-838b32",
+      "date": "2026-11-24",
+      "title": "Optical design method of a Czerny&ndash;Turner spectrometer based on generalized Coddington equations",
+      "authors": "Guo Xia, Ying Xu, Zhili Wei, Zhiwei Feng, Qingcheng Cui, Longqi Shen, Xin Wang, Tianhao Yuan",
+      "institutions": [],
+      "journal": "Chinese Optics",
+      "doi": "10.3724/co.2026-0144",
+      "url": "https://doi.org/10.3724/co.2026-0144",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "General Technology"
+      ],
+      "glyph": "raman",
+      "summary": "",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
       "id": "10-1109-jstars-2026-3756063-b435ae",
       "date": "2026-11-20",
       "title": "Multistage Spatial–Spectral Decoupling and Fusion Network for Single Hyperspectral Image Super-Resolution",
@@ -7404,6 +9030,29 @@
       "feature": false,
       "fig": null,
       "source": "openalex"
+    },
+    {
+      "id": "10-3724-ope-20263421-3309-c12c3c",
+      "date": "2026-11-16",
+      "title": "Ultrafast terahertz modulation based on bound states in the continuum metasurfaces",
+      "authors": "Siyang HU, Yuze HU, Xiang'ai CHENG, Tian JIANG",
+      "institutions": [],
+      "journal": "Optics and Precision Engineering",
+      "doi": "10.3724/ope.20263421.3309",
+      "url": "https://doi.org/10.3724/ope.20263421.3309",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "THz & Low-Frequency"
+      ],
+      "glyph": "thz",
+      "summary": "",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
     },
     {
       "id": "10-1016-j-aca-2026-346477-bb5b8d",
@@ -7432,6 +9081,76 @@
       "feature": false,
       "fig": null,
       "source": "europepmc"
+    },
+    {
+      "id": "10-3724-cjlcd-2026-0189-6fedb9",
+      "date": "2026-10-26",
+      "title": "Design of a liquid-crystal-tunable terahertz coding metasurface for beam steering and near-field imaging",
+      "authors": "Yue YANG, Qingqing LI, Bin WU, Jia CONG, Jie ZHAO, Haitao DAI",
+      "institutions": [],
+      "journal": "Chinese Journal of Liquid Crystals and Displays",
+      "doi": "10.3724/cjlcd.2026-0189",
+      "url": "https://doi.org/10.3724/cjlcd.2026-0189",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "THz & Low-Frequency"
+      ],
+      "glyph": "thz",
+      "summary": "",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-3724-co-en-2026-0005-57dc7f",
+      "date": "2026-10-09",
+      "title": "Generation of a high spectral power supercontinuum covering the ultraviolet to infrared by a femtosecond laser multi-filament array in fused silica",
+      "authors": "Ya-jun GUO, Jian-ji WANG",
+      "institutions": [],
+      "journal": "Chinese Optics",
+      "doi": "10.3724/co.en-2026-0005",
+      "url": "https://doi.org/10.3724/co.en-2026-0005",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "General Technology"
+      ],
+      "glyph": "raman",
+      "summary": "",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-3724-co-2026-0076-704c5e",
+      "date": "2026-10-09",
+      "title": "Dual-functional switchable terahertz chiral metasurface based on graphene",
+      "authors": "Yi-xin ZHANG, Shi-jie DENG, Jian LIAO, Hou-quan LIU",
+      "institutions": [],
+      "journal": "Chinese Optics",
+      "doi": "10.3724/co.2026-0076",
+      "url": "https://doi.org/10.3724/co.2026-0076",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Materials",
+        "THz & Low-Frequency"
+      ],
+      "glyph": "thz",
+      "summary": "",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
     },
     {
       "id": "10-1186-s13643-026-03344-1-badba0",
@@ -7524,5 +9243,5 @@
     }
   ],
   "removed": [],
-  "updated": "2026-12-18"
+  "updated": "2026-12-19"
 }
