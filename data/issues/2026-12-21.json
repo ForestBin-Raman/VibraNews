@@ -1,0 +1,388 @@
+{
+  "id": "2026-12-21",
+  "number": 8,
+  "date": "2026-12-21",
+  "window": [
+    "2026-12-21",
+    "2026-12-21"
+  ],
+  "articles": [
+    {
+      "id": "10-1016-j-nantod-2026-103266-fd8326",
+      "date": "2027-02-01",
+      "title": "Droplet microfluidic SERS: From signal enhancement strategies to advanced molecular detection",
+      "authors": "Xueshan Jing, Zixuan Xue, Zhangshuo Cao, Wenhao Liang, Shuang Zhao, Zhehai Zhou, Huawei Chen",
+      "institutions": [],
+      "journal": "Nano Today",
+      "doi": "10.1016/j.nantod.2026.103266",
+      "url": "https://doi.org/10.1016/j.nantod.2026.103266",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "SERS / TERS"
+      ],
+      "glyph": "sers",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1016-j-isprsjprs-2026-12-015-b3953b",
+      "date": "2027-02-01",
+      "title": "Hyperspectral data in the realm of Geospatial Foundation Models: A systematic review of spectral feature extraction and integration strategies",
+      "authors": "Julia Anna Leonardi, Alberto Vavassori, Valerio Marsocci, Maria Antonia Brovelli",
+      "institutions": [],
+      "journal": "ISPRS Journal of Photogrammetry and Remote Sensing",
+      "doi": "10.1016/j.isprsjprs.2026.12.015",
+      "url": "https://doi.org/10.1016/j.isprsjprs.2026.12.015",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Spectral Imaging",
+        "Reviews"
+      ],
+      "glyph": "hsi",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-3389-ftox-2026-2035724-547542",
+      "date": "2026-12-21",
+      "title": "Micropillar arrays coupled with high-resolution Raman spectroscopy for spatially organized enrichment and rapid identification of nanoplastics in aquatic environments",
+      "authors": "Qian Zhou, Jiamiao Jiang, Zheyuan Ma, Chao Wu, Jianbin Zheng, Qingqing Ji, Chang Lv, Peng Guo, Duman Imanmadi, Chao Yang, Qi Chen, Daoyong Zhang, Xiangliang Pan",
+      "institutions": [
+        "Shandong Key Laboratory of Eco-Environmental Science for the Yellow River Delta",
+        "College of Environment",
+        "Ltd"
+      ],
+      "journal": "Frontiers in Toxicology",
+      "doi": "10.3389/ftox.2026.2035724",
+      "url": "https://doi.org/10.3389/ftox.2026.2035724",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Environmental",
+        "Food & Agriculture",
+        "Spontaneous Raman"
+      ],
+      "glyph": "raman",
+      "summary": "Introduction Efficient preconcentration, rapid identification, and accurate enumeration of Q8 nanoplastics are essential for characterizing their exposure in aquatic environments; however, quantitative analysis remains challenging due to their minute size, difficult spatial localization, and time-consuming procedures. Methods An analytical approach combining microelectrophoresis-driven micropillar arrays with high-resolution micro-Raman spectroscopy was developed. The microfluidic chip incorporates five micropillar array zones with distinct inter-column gaps. Polystyrene (PS) nanoparticles (NPs) were spectrally screened using μ-Raman spectroscopy in SWIFT fast acquisition mode. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1002-smtd-71196-e05bcd",
+      "date": "2026-12-20",
+      "title": "Non‐Perturbative Bacterial Identification Directly From Solid Agar Plates Using Raman Micro‐Spectroscopy and Machine Learning (Small Methods 24/2026)",
+      "authors": "Jeong Hee Kim, Jia Dong, Marissa Morales, Loza Tadesse",
+      "institutions": [
+        "Jameel Clinic for AI &amp"
+      ],
+      "journal": "Small Methods",
+      "doi": "10.1002/smtd.71196",
+      "url": "https://doi.org/10.1002/smtd.71196",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Bacteriology",
+        "Data Analysis & AI"
+      ],
+      "glyph": "raman",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1002-wcms-70099-b47af9",
+      "date": "2026-12-20",
+      "title": "Multiscale Modeling for Vibrational Spectroscopy in Condensed Phase",
+      "authors": "Tommaso Giovannini, Sara Gómez, Chiara Cappelli",
+      "institutions": [
+        "Department of Physics University of Rome Tor Vergata"
+      ],
+      "journal": "WIREs Computational Molecular Science",
+      "doi": "10.1002/wcms.70099",
+      "url": "https://doi.org/10.1002/wcms.70099",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Environmental",
+        "Chiral (ROA / VCD)"
+      ],
+      "glyph": "chiral",
+      "summary": "The accurate simulation of vibrational spectra in condensed phases represents one of the most active and challenging frontiers in computational spectroscopy. In this review, we present an overview of multiscale approaches for the modeling of infrared (IR), Raman, resonance Raman (RR), vibrational circular dichroism (VCD), and Raman optical activity (ROA) spectra in complex environments. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1038-s41598-026-83949-7-6b8a5a",
+      "date": "2026-12-19",
+      "title": "Interfacial engineering of V4C3 MXene@Na2Ti3O7 nanocomposites for advanced conventional and flexible symmetric supercapacitor devices",
+      "authors": "Aditya Rohila, Nitin Kumar Gautam, Bhavi Agrawal, Madhav Dobhal, Mayora Varshney, Hyun‐Joon Shin, Shalendra Kumar, Ranjeet Kumar Brajpuriya, Aditya Sharma",
+      "institutions": [
+        "University of Petroleum and Energy Studies",
+        "Uttaranchal University",
+        "Chungbuk National University"
+      ],
+      "journal": "Scientific Reports",
+      "doi": "10.1038/s41598-026-83949-7",
+      "url": "https://doi.org/10.1038/s41598-026-83949-7",
+      "oa": true,
+      "license": "CC BY-NC-ND",
+      "categories": [
+        "Spontaneous Raman"
+      ],
+      "glyph": "raman",
+      "summary": "Na 2 Ti 3 O 7 is limited by low electronic conductivity and slow Na + diffusion, whereas V 4 C 3 MXene offers high conductivity and rich vanadium-based redox activity. Their hybridization is therefore expected to enhance charge transport and overall electrochemical performance. In this work, a barely reported V 4 C 3 MXene@Na 2 Ti 3 O 7 (MXene/NTO) nanocomposite with 1–10 wt% MXene loading was synthesized and investigated for supercapacitor applications. XRD-Rietveld analysis confirmed monoclinic Na 2 Ti 3 O 7 as the dominant phase (92%), with minor (8%) phase of Na 2 Ti 6 O 13 . …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-15625-0868-3166-25474-4714b8",
+      "date": "2026-12-19",
+      "title": "Voltage bias modulation frequency dependence of the terahertz emission spectral characteristics of gallium arsenide photoconductive antennas",
+      "authors": "Lourdes Nicole Dela Rosa, Gian Carlo Carrillo, Orlee Catay, Joshua Omar Pestaño, Joaquin Nicolas Tuanquin, Ivan Cedrick Verona, Arcturus Gabriel Mendenilla, John Paul Ferrolino, Masaki Yoshimura, Aito Tamura, Arvin Lester Cornejo Jusi, Ryosuke Onogi, Yuta Shimizu, Mary Clare Escaño, Hideaki Kitahara, Masahiko Tani, Hannah Bardolaza, Armando Somintac, Arnel Salvador, Elmer Estacio",
+      "institutions": [],
+      "journal": "Communications in Physics",
+      "doi": "10.15625/0868-3166/25474",
+      "url": "https://doi.org/10.15625/0868-3166/25474",
+      "oa": true,
+      "license": "CC BY-SA 4.0",
+      "categories": [
+        "THz & Low-Frequency",
+        "Data Analysis & AI"
+      ],
+      "glyph": "thz",
+      "summary": "We report the terahertz (THz) emission intensity and frequency spectral dependence of gallium arsenide photoconductive antenna (PCA) on the bias voltage modulation frequency for three PCA geometries— dipole, bowtie, and spiral designs. Two waveforms: square and sinusoid (sine) wave bias were utilized in the experiment wherein the bias voltage frequency was varied over three and four orders of magnitude, respectively. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1021-acssensors-6c02901-b41910",
+      "date": "2026-12-18",
+      "title": "Machine Learning-Enhanced Dual-Readout Sensing Platform: Precise Monitoring of Ferritin during Electrical Stimulation-Mediated Senescent Hepatocyte Clearance",
+      "authors": "Zutao Chen, Zhi Wang, Yaowen Chang, Zhanfeng Li, Chuanping Li, Zhourui Xu, Guohua Qi, Yongdong Jin",
+      "institutions": [
+        "Shenzhen University",
+        "Anhui Polytechnic University"
+      ],
+      "journal": "ACS Sensors",
+      "doi": "10.1021/acssensors.6c02901",
+      "url": "https://doi.org/10.1021/acssensors.6c02901",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "SERS / TERS",
+        "Data Analysis & AI"
+      ],
+      "glyph": "sers",
+      "summary": "Accurate quantification of intracellular ferritin expression levels is pivotal for assessing hepatocyte senescence. Herein, a machine learning-boosted, dual-readout immunoassay platform was established for ferritin detection by coupling surface-enhanced Raman spectroscopy (SERS) with electrochemiluminescence (ECL). This dual-mode biosensor demonstrated exceptional sensitivity, yielding an ultra-low detection limit of approximately 0.43 pg/mL. Crucially, a gradient boosting regression algorithm with weight self-adaptation (GBR-WSA) was designed for advanced data processing, enabling the built-in cross-validation of heterogeneous quantitative signals. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1093-bulcsj-uoag182-870b66",
+      "date": "2026-12-17",
+      "title": "Characterization of Single-Particle SERS from Double-Walled Gold Nanoframes in Liquid",
+      "authors": "Yaqi Zhang, Sooyeon Kim, Masae Ohno, Latiefa Kamarulzaman, Yuichi Taniguchi",
+      "institutions": [
+        "Kyoto University",
+        "Institute for Integrated Cell-Material Sciences, Kyoto University",
+        "The University of Tokyo"
+      ],
+      "journal": "Bulletin of the Chemical Society of Japan",
+      "doi": "10.1093/bulcsj/uoag182",
+      "url": "https://doi.org/10.1093/bulcsj/uoag182",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "SERS / TERS"
+      ],
+      "glyph": "sers",
+      "summary": "Gold nanoframes (AuNFs) are hollow gold nanostructures that give strong surface-enhanced Raman scattering (SERS) at the gaps of their open framework. AuNF SERS has been measured on dry substrates, or in liquid as signals accumulated from many particles, but not on single nanoframes in liquid. Here we characterize the SERS of single double-walled AuNFs in liquid, labeled with the Raman reporter 4-mercaptobenzoic acid (4-MBA) and measured with a light-sheet microscope whose low background reveals weak single-particle signals. To examine how the amount of label affects the signal, we measured nanoframes in free suspension across a series of 4-MBA concentrations. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-1002-ange-3833444-fb6279",
+      "date": "2026-12-16",
+      "title": "Solid‐State Raman Optical Activity Reveals Structure and Orientation of Chiral Isotropic Crystals",
+      "authors": "Daniel Vala, Jiří Kessler, Eliška Skořepová, Jana Hudecová, Adam Sklenář, Jaroslav Šebestík, Václav Eigner, Josef Kapitán, Petr Bouř",
+      "institutions": [
+        "Palacký University Olomouc",
+        "Czech Academy of Sciences, Institute of Organic Chemistry and Biochemistry",
+        "FZU - Institute of Physics of the Czech Academy of Sciences"
+      ],
+      "journal": "Angewandte Chemie",
+      "doi": "10.1002/ange.3833444",
+      "url": "https://doi.org/10.1002/ange.3833444",
+      "oa": true,
+      "license": "CC BY",
+      "categories": [
+        "Chiral (ROA / VCD)"
+      ],
+      "glyph": "chiral",
+      "summary": "While Raman optical activity (ROA) is an excellent method for probing molecular structure in liquids and solutions, solid-state applications have been hindered by experimental and theoretical obstacles. For NaClO3 and NaBrO3 chiral crystals, however, high-quality Raman and ROA spectra measured within a wide wavenumber range (50-4550 cm-1) could be obtained and compared to theoretical predictions. For NaClO3, the measurement was completed by vibrational circular dichroism. Measurements on a goniometric stage revealed a significant dependence of Raman and, in particular, ROA intensity on the crystal orientations. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-26599-nr-2027-94909430-4b60fa",
+      "date": "2026-12-15",
+      "title": "Application demonstration of carbon nanotube film in gas field visualization",
+      "authors": "Xianli Chen, Jiaping Wang, Shoushan Fan, Peng Liu",
+      "institutions": [],
+      "journal": "Nano Research",
+      "doi": "10.26599/nr.2027.94909430",
+      "url": "https://doi.org/10.26599/nr.2027.94909430",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "General Technology"
+      ],
+      "glyph": "raman",
+      "summary": "Applications is the ultimate orientation of materials research, and developing new application scenarios represents the frontier of applied research. Here we introduce a new application of carbon nanotube in the visualization of gas field. A super-aligned carbon nanotube (SACNT) film was used as an infrared imaging medium. Its low heat capacity per unit area, large specific surface area and low in-plane thermal conductivity enable rapid thermal response and localized temperature mapping. We can visualize the transient gas dynamics, including Kármán vortex streets, and acquire the two-dimensional slice snapshots for tomographic imaging and three-dimensional reconstruction. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": {
+        "src": "covers/nano-research.jpg",
+        "kind": "cover",
+        "credit": "Journal cover · Nano Research"
+      },
+      "source": "crossref"
+    },
+    {
+      "id": "10-1016-j-microc-2026-120750-79cd83",
+      "date": "2026-12-01",
+      "title": "SERS detection of polycyclic aromatic hydrocarbons with an automated adsorption enhancement system",
+      "authors": "Xia Yan, Jia Wenjie, Z J Yang, Congcong Hu",
+      "institutions": [
+        "China Academy of Space Technology",
+        "Ocean University of China"
+      ],
+      "journal": "Microchemical Journal",
+      "doi": "10.1016/j.microc.2026.120750",
+      "url": "https://doi.org/10.1016/j.microc.2026.120750",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "SERS / TERS"
+      ],
+      "glyph": "sers",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-1016-j-saa-2026-129376-3e90b9",
+      "date": "2026-12-01",
+      "title": "Spectroscopic analysis and diagnosis of multiple myeloma using infrared and Raman spectroscopy",
+      "authors": "Zehua Fan, Chenyu Li, Qiran Sun, Yiwen Luo, Jiayong Li, Bin Cong, Ping Huang",
+      "institutions": [],
+      "journal": "Spectrochimica Acta Part A: Molecular and Biomolecular Spectroscopy",
+      "doi": "10.1016/j.saa.2026.129376",
+      "url": "https://doi.org/10.1016/j.saa.2026.129376",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Spontaneous Raman"
+      ],
+      "glyph": "raman",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1016-j-saa-2026-129320-3069ba",
+      "date": "2026-12-01",
+      "title": "Baseline verification and a dual-benchmark efficiency metric in the evaluation of near-infrared calibration transfer",
+      "authors": "Yuchang Li, Panlin Li, Yutong Feng, Hua Huang, Longjie Li, Ya Liu, Junxian Guo",
+      "institutions": [],
+      "journal": "Spectrochimica Acta Part A: Molecular and Biomolecular Spectroscopy",
+      "doi": "10.1016/j.saa.2026.129320",
+      "url": "https://doi.org/10.1016/j.saa.2026.129320",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "IR / NIR"
+      ],
+      "glyph": "ir",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-66514-ssst34-2-226-240-ca290c",
+      "date": "2026-12-01",
+      "title": "Observation of Low-Energy Vibrational Dynamics in Tellurite Glass by Inelastic Neutron Scattering",
+      "authors": "Muhammad Siddiq Fadhil Sutrisno, Muhammad Asif Ahmad Khushaini, Goran Jan Nilsen",
+      "institutions": [
+        "Faculty of Science and Technology Universiti Kebangsaan Malaysia",
+        "Rutherford Appleton Laboratory"
+      ],
+      "journal": "Solid State Science and Technology",
+      "doi": "10.66514/ssst34-2-226-240",
+      "url": "https://doi.org/10.66514/ssst34-2-226-240",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Other Vibrational",
+        "General Technology"
+      ],
+      "glyph": "raman",
+      "summary": "The low-energy vibrational dynamics of a 10BaO–90TeO₂ mol% tellurite glass have been measured by inelastic neutron scattering on the MARI direct-geometry chopper spectrometer at the ISIS Neutron and Muon Source, using an incident energy of 24.9 meV at a sample temperature of 6 K. The generalised vibrational density of states G(E) was obtained over the range 3.4–20 meV from the measured dynamic structure factor S(Q,E), integrated over a fixed momentum-transfer window of 2.0–5.0 Å⁻¹. G(E) rises continuously from the low-energy limit of the measurement towards the main vibrational band, with a shoulder near 5–7 meV. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    }
+  ],
+  "removed": [],
+  "updated": "2026-12-21"
+}
