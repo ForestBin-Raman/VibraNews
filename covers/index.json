@@ -708,5 +708,20 @@
     "src": "covers/russian-chemical-bulletin.jpg",
     "kind": "cover",
     "credit": "Journal cover · Russian Chemical Bulletin"
+  },
+  "journal of analytical chemistry": {
+    "src": "covers/journal-of-analytical-chemistry.jpg",
+    "kind": "cover",
+    "credit": "Journal cover · Journal of Analytical Chemistry"
+  },
+  "journal of materials chemistry a": {
+    "src": "covers/journal-of-materials-chemistry-a.jpg",
+    "kind": "cover",
+    "credit": "Journal cover · Journal of Materials Chemistry A"
+  },
+  "journal of the college of basic education": {
+    "src": "covers/journal-of-the-college-of-basic-education.jpg",
+    "kind": "cover",
+    "credit": "Journal cover · Journal of the College of Basic Education"
   }
 }
