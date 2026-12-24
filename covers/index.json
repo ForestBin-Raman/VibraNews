@@ -723,5 +723,15 @@
     "src": "covers/journal-of-the-college-of-basic-education.jpg",
     "kind": "cover",
     "credit": "Journal cover · Journal of the College of Basic Education"
+  },
+  "advances in experimental medicine and biology": {
+    "src": "covers/advances-in-experimental-medicine-and-biology.jpg",
+    "kind": "cover",
+    "credit": "Journal cover · Advances in experimental medicine and biology"
+  },
+  "studia universitatis babeș-bolyai chemia": {
+    "src": "covers/studia-universitatis-babe-bolyai-chemia.jpg",
+    "kind": "cover",
+    "credit": "Journal cover · Studia Universitatis Babeș-Bolyai Chemia"
   }
 }
