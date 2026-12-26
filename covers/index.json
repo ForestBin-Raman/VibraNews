@@ -733,5 +733,10 @@
     "src": "covers/studia-universitatis-babe-bolyai-chemia.jpg",
     "kind": "cover",
     "credit": "Journal cover · Studia Universitatis Babeș-Bolyai Chemia"
+  },
+  "nanophotonics": {
+    "src": "covers/nanophotonics.jpg",
+    "kind": "cover",
+    "credit": "Journal cover · Nanophotonics"
   }
 }
