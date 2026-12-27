@@ -4,7 +4,7 @@
   "date": "2026-12-21",
   "window": [
     "2026-12-21",
-    "2026-12-26"
+    "2026-12-27"
   ],
   "articles": [
     {
@@ -590,6 +590,30 @@
       "source": "crossref"
     },
     {
+      "id": "10-22214-ijraset-2026-86353-b36f3d",
+      "date": "2026-12-31",
+      "title": "Fourier Transform Interferometry and Its Applications in Spectral Analysis and Advanced Photonic Systems",
+      "authors": "Muhammad Arif Bin Jalil, Abubakar Sahabi",
+      "institutions": [],
+      "journal": "International Journal for Research in Applied Science and Engineering Technology",
+      "doi": "10.22214/ijraset.2026.86353",
+      "url": "https://doi.org/10.22214/ijraset.2026.86353",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "IR / NIR",
+        "Spectrometer Design"
+      ],
+      "glyph": "spec",
+      "summary": "Fourier Transform Interferometry is an important optical measurement approach that combines the principles of wave interference with computational spectral analysis. The technique records variations in optical intensity as a function of optical path difference and subsequently processes the recorded interferogram to obtain information about the spectral composition of the incident radiation. Its ability to collect information from a broad spectral region and recover the corresponding spectrum through numerical transformation has made it an essential foundation of modern Fourier transform spectroscopy. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
       "id": "10-1021-acsami-6c24215-3d25c6",
       "date": "2026-12-28",
       "title": "A Theranostic Janus Dressing for Multiplexed SERS Biomarker Profiling and NIR-II Photothermal Therapy of Infected Diabetic Wounds",
@@ -617,6 +641,189 @@
       "feature": false,
       "fig": null,
       "source": "europepmc"
+    },
+    {
+      "id": "10-1080-10408347-2026-2780077-0171a1",
+      "date": "2026-12-26",
+      "title": "Application of Vibrational Spectroscopy and Machine Learning in Diagnostics of Rheumatic Disorders",
+      "authors": "Cuprych P, Mazurek S, Kratz EM",
+      "institutions": [
+        "Laboratory of Chemometrics and Applied Spectroscopy",
+        "Wroclaw Medical University"
+      ],
+      "journal": "Critical reviews in analytical chemistry",
+      "doi": "10.1080/10408347.2026.2780077",
+      "url": "https://doi.org/10.1080/10408347.2026.2780077",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Data Analysis & AI",
+        "Reviews"
+      ],
+      "glyph": "raman",
+      "summary": "The clinical diagnosis of rheumatic diseases poses a significant challenge due to the significant similarity of clinical symptoms across various disease entities. Therefore, there is a need to develop new, reliable analytical protocols enabling the determination and identification of specific biomarkers in body fluids and tissues. Vibrational spectroscopy techniques are increasingly used in medical diagnostics. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "europepmc"
+    },
+    {
+      "id": "10-1016-j-jcct-2026-12-001-893435",
+      "date": "2026-12-26",
+      "title": "Histology-trained, AI-based quantification of coronary plaque burden and composition on CTA validated against NIRS-IVUS",
+      "authors": "İbiş ANÖ, Ramasamy A, Zeren G, Kumaran T, Sharma A, Moon JC, Bouratzis V, Serruys PW, Baumbach A, Mathur A, Torii R, Pugliese F, Bitar JA, Ahmadi A, Narula J, Bourantas CV",
+      "institutions": [
+        "Barts Heart Center",
+        "Centre for Cardiovascular Medicine and Devices",
+        "National Heart & Lung Institute"
+      ],
+      "journal": "Journal of cardiovascular computed tomography",
+      "doi": "10.1016/j.jcct.2026.12.001",
+      "url": "https://doi.org/10.1016/j.jcct.2026.12.001",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "IR / NIR"
+      ],
+      "glyph": "ir",
+      "summary": "Background Coronary computed tomography angiography (CTA) enables accurate assessment of luminal dimensions, but the quantification of plaque burden and composition has been constrained by limited spatial resolution and reliance on attenuation-based tissue classification. Artificial intelligence (AI)-based analysis may overcome these limitations, provided its outputs are validated against state-of-the-art intravascular multimodality imaging. Methods Patients with chronic coronary syndrome who underwent CTA and multivessel near-infrared spectroscopy-intravascular ultrasound (NIRS-IVUS) imaging were studied. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "europepmc"
+    },
+    {
+      "id": "10-51298-vmj-v568i2-19435-b54073",
+      "date": "2026-12-26",
+      "title": "QUANTIFICATION OF POTASSIUM ACETATE IN BIOLOGICAL SAMPLE PRESERVATION SOLUTION USING RAMAN SPECTROSCOPY",
+      "authors": "Minh Viet Trinh, Van Ket Chu, Tuan Men Do",
+      "institutions": [],
+      "journal": "Tạp chí Y học Việt Nam",
+      "doi": "10.51298/vmj.v568i2.19435",
+      "url": "https://doi.org/10.51298/vmj.v568i2.19435",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Spontaneous Raman",
+        "General Technology"
+      ],
+      "glyph": "raman",
+      "summary": "Objective: To develop and validate a Raman spectroscopy method for quantifying potassium acetate in high-salt-matrix biological preservation solutions. Methods: An experimental study was carried out on a LabRam Soleil Raman spectrometer (Horiba) equipped with a 532 nm laser. Optimized parameters: laser power 63%, integration time 15 s, and 3 accumulations. A calibration curve was constructed over the range of 10–40% (w/w). The method was validated for precision, trueness (against potentiometric titration), and ruggedness. Five real samples from Institute 69 were analyzed. Results: The calibration equation was y = 909.3x − 2438.4 (R² = 0.9984). The limit of quantification (LOQ) was 10%. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": {
+        "src": "covers/t-p-ch-y-h-c-vi-t-nam.jpg",
+        "kind": "cover",
+        "credit": "Journal cover · Tạp chí Y học Việt Nam"
+      },
+      "source": "crossref"
+    },
+    {
+      "id": "10-29303-jppipa-v12i12-11572-3f0a85",
+      "date": "2026-12-26",
+      "title": "Physicochemical Analysis of Zea Mays Bee Pollen Powder Based on Water Content, Ash Content, Soluble Time , Fourier Transform Infrared Spectroscopy (FTIR) and Particle Size Distribution",
+      "authors": "Adinda Thalia Tsalsabilla, Agus Susilo, Dedes Amertaningtyas, Sri Minarti, Firman Jaya",
+      "institutions": [
+        "Brawijaya University",
+        "University of Brawijaya"
+      ],
+      "journal": "Jurnal Penelitian Pendidikan IPA",
+      "doi": "10.29303/jppipa.v12i12.11572",
+      "url": "https://doi.org/10.29303/jppipa.v12i12.11572",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Food & Agriculture",
+        "IR / NIR"
+      ],
+      "glyph": "ir",
+      "summary": "Bee pollen is a natural product rich in nutrients and bioactive compounds with considerable potential as a functional food ingredient. However, its complex physical structure may limit the accessibility of these compounds. This study aimed to investigate the effects of grinding duration on the physicochemical properties of Zea mays bee pollen powder. The experiment employed a completely randomized design with three grinding treatments: 0 minutes (P0), 1 minute (P1), and 2 minutes (P2). The evaluated parameters included moisture content, ash content, dissolution time, particle size distribution, and Fourier Transform Infrared Spectroscopy (FTIR) profiles. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1021-cbmi-6c00178-f107d4",
+      "date": "2026-12-26",
+      "title": "Mid-infrared Photothermal Microscopy in Practice: Molecular Insights across Scientific Frontiers",
+      "authors": "Penghao Chen, Siming Wang, Hyeon Jeong Lee, Delong Zhang",
+      "institutions": [
+        "Zhejiang University",
+        "Privolzhsky Research Medical University"
+      ],
+      "journal": "Chemical &amp; Biomedical\nImaging",
+      "doi": "10.1021/cbmi.6c00178",
+      "url": "https://doi.org/10.1021/cbmi.6c00178",
+      "oa": true,
+      "license": "CC BY-NC-ND 4.0",
+      "categories": [
+        "Cell Biology",
+        "Materials",
+        "Photothermal IR",
+        "Spectral Imaging"
+      ],
+      "glyph": "mip",
+      "summary": "In situ chemical imaging of specific molecular structure and dynamics across biological and materials systems faces pressing challenges in resolution, specificity, and sensitivity. mid-infrared photothermal microscopy (MIP), also known as optical photothermal infrared (O-PTIR), addresses these challenges by using mid-infrared absorption to heat the sample and detecting the resulting changes in optical properties with a visible probe, thereby providing molecular fingerprints with submicrometer spatial precision and 3D optical sectioning. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1021-jacsau-6c01225-cfc458",
+      "date": "2026-12-26",
+      "title": "Time-Resolved Microscopic Chemical Imaging of Diffusion-Controlled CaCO3 Polymorph Precipitation in Confining Porous Media",
+      "authors": "Ashish D. Rajyaguru, Enzo Curti, Christian Appel, Daniel Grolimund",
+      "institutions": [
+        "Paul Scherrer Institute"
+      ],
+      "journal": "JACS Au",
+      "doi": "10.1021/jacsau.6c01225",
+      "url": "https://doi.org/10.1021/jacsau.6c01225",
+      "oa": true,
+      "license": "CC BY-NC-ND 4.0",
+      "categories": [
+        "Spectral Imaging"
+      ],
+      "glyph": "hsi",
+      "summary": "Calcium carbonate polymorphism is central to biogeochemical and engineering processes, yet the factors controlling nucleation and growth under confined conditions remain poorly resolved. Here, we present a novel methodology that enables direct, undisturbed observation of multiphase calcium carbonate precipitation and its spatiotemporal evolution under confinement, using synchrotron-based, time-resolved multimodal chemical imaging complemented by continuous optical microscopy. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-7759-cureus-121733-673506",
+      "date": "2026-12-26",
+      "title": "Machine Learning-Assisted Multispectral, Hyperspectral, and Autofluorescence Imaging for Melanoma Detection: A Systematic Review and Diagnostic Test Accuracy Meta-Analysis",
+      "authors": "Ahmed Rawshdeh, Yousef Alsalhi, Noorhan M Al-Kadhimi, Mohammad A Al-Kaabneh, Tariq Mistarihi, Hashem S Mosleh, Naya I Althrouf, Karam A Alhyari, Abdelrahman K Alsaidi, Lama H Al-Hamaideh, Salma Alamro",
+      "institutions": [],
+      "journal": "Cureus",
+      "doi": "10.7759/cureus.121733",
+      "url": "https://doi.org/10.7759/cureus.121733",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Dermatology",
+        "Spectral Imaging",
+        "Data Analysis & AI"
+      ],
+      "glyph": "hsi",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
     },
     {
       "id": "10-1364-oe-620409-f6270c",
@@ -660,6 +867,134 @@
       ],
       "glyph": "thz",
       "summary": "Surface plasmon (SP) vortices, characterized by helical phase distributions and carrying orbital angular momentum, have attracted considerable attention owing to their potential applications in on-chip information processing, optical multiplexing, and particle manipulation. In this work, we propose a graphene-integrated metasurface comprising a circular array of equally spaced pairs of coupled bar-shaped and split-ring slits. The split-ring slits are positioned on the inner side of the annular array, with graphene patches bridging their base slits. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1002-smtd-71327-99f52b",
+      "date": "2026-12-25",
+      "title": "Optical-Computational Synergy in Open-Top Backscattering Microscopy Enables Label-Free Imaging of Intercellular Networks and Organelle Dynamics",
+      "authors": "Kwon IH, Kim S, Noh SE, Park JJ, Lee SW, Ly NP, Kim JH, Lee TG",
+      "institutions": [
+        "Korea Research Institute of Standards and Science (KRISS)",
+        "Fight Against Angiogenesis-Related Blindness (FARB) Laboratory",
+        "Global Excellence Center For Gene & Cell Therapy (GEC-GCT)"
+      ],
+      "journal": "Small methods",
+      "doi": "10.1002/smtd.71327",
+      "url": "https://doi.org/10.1002/smtd.71327",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Cell Biology",
+        "Food & Agriculture",
+        "Spectral Imaging"
+      ],
+      "glyph": "hsi",
+      "summary": "Label-free detection of tunneling nanotubes (TNTs), filopodia, and organelle dynamics presents a fundamental optical challenge due to the steep decay of scattering cross-sections at the Mie-to-Rayleigh transition boundary. Conventional label-free techniques offer limited contrast, whereas interferometric methods achieve high sensitivity. Here, we present LION-OBS, an open-top backscattering microscopy platform that records the scattered intensity of these structures against a dark background. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "europepmc"
+    },
+    {
+      "id": "10-1002-jrs-70251-4f78e3",
+      "date": "2026-12-25",
+      "title": "Infrared and Raman Spectra of Nephrite After Heating: Implications for the Whitening Mechanism of Nephrite Artifact Excavated From the Jiuligang Site of Daxi Culture",
+      "authors": "Ping Li, Liu Yungui, Qian Zhong, Qifang Xiang, Zhao Liu, Yanjun Song, Xinyu Cai",
+      "institutions": [
+        "School of Gemmology and Materials Science Hebei GEO University Shijiazhuang China",
+        "Hubei Provincial Institute of Cultural Relics and Archaeology Wuhan China",
+        "School of Earth Sciences Hebei GEO University Shijiazhuang China"
+      ],
+      "journal": "Journal of Raman Spectroscopy",
+      "doi": "10.1002/jrs.70251",
+      "url": "https://doi.org/10.1002/jrs.70251",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Spontaneous Raman"
+      ],
+      "glyph": "raman",
+      "summary": "The whitening of unearthed nephrite artifacts is a common phenomenon, but its origin remains controversial, particularly whether it arises from weathering after burial or burnt offering. In this study, infrared and Raman spectroscopy were employed to investigate the phase transitions of tremolite, actinolite, and minor minerals in nephrite during heating. The results reveal that the phase transition of tremolite can be roughly divided into three stages: ~20°C–900°C (tremolite), 900°C–1000°C (tremolite + pyroxene solid solution), and 1000°C–1100°C (pyroxene solid solution). …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1002-bkcs-70310-a00278",
+      "date": "2026-12-25",
+      "title": "Harnessing electronic resonance for single‐molecule vibrational spectroscopy and microscopy",
+      "authors": "Sang‐Hee Shim",
+      "institutions": [
+        "Department of Chemistry Korea University Seoul South Korea"
+      ],
+      "journal": "Bulletin of the Korean Chemical Society",
+      "doi": "10.1002/bkcs.70310",
+      "url": "https://doi.org/10.1002/bkcs.70310",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "SRS / CARS"
+      ],
+      "glyph": "srs",
+      "summary": "Vibrational spectroscopy provides chemically specific information through narrow spectral bandwidths, offering substantial potential for multiplexed molecular imaging. However, the intrinsically weak Raman response has long limited its sensitivity, particularly at the single‐molecule level. Electronic pre‐resonance enhancement of stimulated Raman scattering (SRS) has greatly improved detection sensitivity and enabled highly multiplexed imaging. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1364-oe-612445-263c36",
+      "date": "2026-12-25",
+      "title": "Unwrapping and Super-Resolution Integrated Reconstruction for Infrared Panoramic Annular Imaging",
+      "authors": "Yongxin Ren, Mingfei Xu, xiaofei zhang, Lun Jiang, Yongnan Lu, Lin Li, Yuxin Li, Zhanquan Chai, xinzhuo wang",
+      "institutions": [],
+      "journal": "Optics Express",
+      "doi": "10.1364/oe.612445",
+      "url": "https://doi.org/10.1364/oe.612445",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "General Technology"
+      ],
+      "glyph": "raman",
+      "summary": "",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1002-smtd-71317-b8d50f",
+      "date": "2026-12-25",
+      "title": "An Imaging‐Based Metasurface Test Strip With Gradient Nanostructures for Label‐Free Biosensing",
+      "authors": "Hongtao Feng, Zhuofei Gan, Siyi Min, Zhao Sun, Chuying Sun, Shunchang Gao, Yan Chen, Wen‐Di Li",
+      "institutions": [
+        "Department of Mechanical Engineering The University of Hong Kong Pokfulam Hong Kong China",
+        "Shenzhen Institutes of Advanced Technology Chinese Academy of Sciences Shenzhen China"
+      ],
+      "journal": "Small Methods",
+      "doi": "10.1002/smtd.71317",
+      "url": "https://doi.org/10.1002/smtd.71317",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "General Technology"
+      ],
+      "glyph": "raman",
+      "summary": "Plasmonic metasurfaces have emerged as powerful tools for label‐free biosensing, yet improving their accessibility requires eliminating bulky spectral interrogation systems while maintaining high sensitivity. In this work, we present an imaging‐based metasurface test strip (IMTS) with a linear nanostructure gradient capable of converting minute spectral shifts into macroscopic spatial variations. We combine double‐exposure interference lithography to define the nanopillar diameter gradient with nanoimprint lithography for high‐throughput pattern replication. …",
       "why": "",
       "tier": "notable",
       "pick": false,
@@ -3357,6 +3692,31 @@
       "feature": false,
       "fig": null,
       "source": "crossref"
+    },
+    {
+      "id": "10-1016-j-saa-2026-129393-504322",
+      "date": "2026-12-22",
+      "title": "Hydration-Shell spectra and ion-association behavior of Li<sup>+</sup> and OH<sup>-</sup> in aqueous Lithium hydroxide solutions",
+      "authors": "Ge H, Zhao Y, Yang H, Wang H",
+      "institutions": [
+        "Chinese Academy of Sciences",
+        "Qinghai Institute of Salt Lakes"
+      ],
+      "journal": "Spectrochimica acta. Part A, Molecular and biomolecular spectroscopy",
+      "doi": "10.1016/j.saa.2026.129393",
+      "url": "https://doi.org/10.1016/j.saa.2026.129393",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "General Technology"
+      ],
+      "glyph": "raman",
+      "summary": "The hydration~shell spectra of Li + and OH - in aqueous LiOH solutions over the concentration range of 0.05-4.0 mol·kg -1 and their concentration-dependent evolution were systematically investigated using Raman difference spectroscopy with simultaneous curve fitting (Raman-DS-SCF) analysis combined with D 2 O isotope substitution Raman difference spectroscopy. Using NaOH solutions of the same concentration as reference systems, the spectral contribution of the counterion (OH - ) was subtracted. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "europepmc"
     },
     {
       "id": "10-3389-ftox-2026-2035724-547542",
@@ -7680,6 +8040,272 @@
       "source": "crossref"
     },
     {
+      "id": "10-1016-j-saa-2026-129421-5dbf6e",
+      "date": "2026-12-01",
+      "title": "Structure–activity relationships of BN(6–14) analogues: Insights from surface-enhanced Raman spectroscopy and receptor activation",
+      "authors": "Edyta Proniewicz, Grzegorz Burnat, Helena Domin, Adam Prahl",
+      "institutions": [],
+      "journal": "Spectrochimica Acta Part A: Molecular and Biomolecular Spectroscopy",
+      "doi": "10.1016/j.saa.2026.129421",
+      "url": "https://doi.org/10.1016/j.saa.2026.129421",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "SERS / TERS"
+      ],
+      "glyph": "sers",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1016-j-jqsrt-2026-110253-226097",
+      "date": "2026-12-01",
+      "title": "High-temperature simulation of the Raman spectra of the isotopologues 13C16O2 and 16O13C18O",
+      "authors": "E. Suárez, C. Ostertag-Henning, M. Carvajal, R. Lemus",
+      "institutions": [],
+      "journal": "Journal of Quantitative Spectroscopy and Radiative Transfer",
+      "doi": "10.1016/j.jqsrt.2026.110253",
+      "url": "https://doi.org/10.1016/j.jqsrt.2026.110253",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Spontaneous Raman"
+      ],
+      "glyph": "raman",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1016-j-jqsrt-2026-110248-89e700",
+      "date": "2026-12-01",
+      "title": "Quantitative rotational spectroscopy of benzothiophene: Transitions up to 303 GHz, electric dipole moment and lowest vibrational states",
+      "authors": "Zbigniew Kisiel",
+      "institutions": [],
+      "journal": "Journal of Quantitative Spectroscopy and Radiative Transfer",
+      "doi": "10.1016/j.jqsrt.2026.110248",
+      "url": "https://doi.org/10.1016/j.jqsrt.2026.110248",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "General Technology"
+      ],
+      "glyph": "raman",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1016-j-saa-2026-129422-b64dce",
+      "date": "2026-12-01",
+      "title": "Lightweight temporal convolutional network with adaptive physical augmentation for diabetes screening based on salivary ATR-FTIR spectra",
+      "authors": "Chenyu Song, Shaohui Cheng, Guanfeng Hou, Yanqing Wang, Longfei Yin, Lili Zou, Guohua Wu",
+      "institutions": [],
+      "journal": "Spectrochimica Acta Part A: Molecular and Biomolecular Spectroscopy",
+      "doi": "10.1016/j.saa.2026.129422",
+      "url": "https://doi.org/10.1016/j.saa.2026.129422",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "IR / NIR"
+      ],
+      "glyph": "ir",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1016-j-ultras-2026-108436-a07611",
+      "date": "2026-12-01",
+      "title": "Accurate determination of optical absorption coefficients of contrast agents using photoacoustic spectroscopy",
+      "authors": "Hasan Koruk, Srinath Rajagopal, Donald G. MacKay, Matthew C. Jackson, Robert M. Edkins",
+      "institutions": [],
+      "journal": "Ultrasonics",
+      "doi": "10.1016/j.ultras.2026.108436",
+      "url": "https://doi.org/10.1016/j.ultras.2026.108436",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Photoacoustic"
+      ],
+      "glyph": "pas",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1016-j-algal-2026-105148-6decdd",
+      "date": "2026-12-01",
+      "title": "Efficiency of protein recovery from microalgal biomass: Mechanistic insights and non-destructive monitoring via FTIR and NIR spectroscopy",
+      "authors": "Sally Fawaz, Hussein Mtairek, Francesc Sepulcre, Amira Haddarah",
+      "institutions": [],
+      "journal": "Algal Research",
+      "doi": "10.1016/j.algal.2026.105148",
+      "url": "https://doi.org/10.1016/j.algal.2026.105148",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "IR / NIR"
+      ],
+      "glyph": "ir",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1016-j-microc-2026-120790-ed92e5",
+      "date": "2026-12-01",
+      "title": "Dual-nanoparticle-enhanced serum SERS fingerprinting with adaptive feature fusion for label-free discrimination of cervical cancer",
+      "authors": "Sha Jiang, Siying Qu, Renna Qiu, Lizhe Wang, Min Kang, Qingyi Wang, Kun Dou, Bingjun Dong",
+      "institutions": [],
+      "journal": "Microchemical Journal",
+      "doi": "10.1016/j.microc.2026.120790",
+      "url": "https://doi.org/10.1016/j.microc.2026.120790",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Oncology",
+        "SERS / TERS"
+      ],
+      "glyph": "sers",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1016-j-cplett-2026-143178-f4757a",
+      "date": "2026-12-01",
+      "title": "Ionic doping effects on the thermodynamics and infrared spectra of water clusters",
+      "authors": "J. Hernández-Rojas, R. Barzaga, F. Calvo, D.J. Wales",
+      "institutions": [],
+      "journal": "Chemical Physics Letters",
+      "doi": "10.1016/j.cplett.2026.143178",
+      "url": "https://doi.org/10.1016/j.cplett.2026.143178",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "General Technology"
+      ],
+      "glyph": "raman",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1016-j-cclet-2026-113859-d8e5e7",
+      "date": "2026-12-01",
+      "title": "Bridge-regulated shortwave-infrared absorption and emission in meso-CF3-BODIPY dimers",
+      "authors": "Xiaoqing Wang, Hang Liu, Mengxi Dong, Jiajia Shen, Yifan Zhang, Qian Sun, Zongxin Ling, Zhipeng Liu",
+      "institutions": [],
+      "journal": "Chinese Chemical Letters",
+      "doi": "10.1016/j.cclet.2026.113859",
+      "url": "https://doi.org/10.1016/j.cclet.2026.113859",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "General Technology"
+      ],
+      "glyph": "raman",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1016-j-oregeorev-2026-107771-a04e41",
+      "date": "2026-12-01",
+      "title": "Thermal infrared spectral indicators for prospecting of Li–bearing pegmatites in the Dahongliutan region, Western Kunlun Orogen, NW China",
+      "authors": "Tianqi Ma, Haoyang Zhou, Lei Wang, Jianqiang Zhao, Huaizhi Bi, Jiwei Zhang, Junming Yao",
+      "institutions": [],
+      "journal": "Ore Geology Reviews",
+      "doi": "10.1016/j.oregeorev.2026.107771",
+      "url": "https://doi.org/10.1016/j.oregeorev.2026.107771",
+      "oa": true,
+      "license": "CC BY-NC-ND 4.0",
+      "categories": [
+        "General Technology"
+      ],
+      "glyph": "raman",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1016-j-actbio-2026-12-056-a8a8b2",
+      "date": "2026-12-01",
+      "title": "Integrative multimodal analysis of phosphorylation-associated remodeling in engineered collagen gels via SHG and mid-IR spectroscopic imaging",
+      "authors": "Tianyi Zheng, Noah D Winkel, Wihan Adi, Benjamin P Robinson, Manish S. Patankar, Filiz Yesilkoy, Paul J Campagnola",
+      "institutions": [],
+      "journal": "Acta Biomaterialia",
+      "doi": "10.1016/j.actbio.2026.12.056",
+      "url": "https://doi.org/10.1016/j.actbio.2026.12.056",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "General Technology"
+      ],
+      "glyph": "raman",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1016-j-jfca-2026-109828-09cfe3",
+      "date": "2026-12-01",
+      "title": "Hyperspectral imaging combined with machine learning for geographic origin discrimination of spotted seabass (Lateolabrax maculatus)",
+      "authors": "Shuai Che, Ang Li, Huan Wang, Changting An, Xuming Kang, Ruixiang Wang, Xiang Fang, Qing Wang, Qiyou Tao, Yun Li, Shufang Liu, Zhimeng Zhuang",
+      "institutions": [],
+      "journal": "Journal of Food Composition and Analysis",
+      "doi": "10.1016/j.jfca.2026.109828",
+      "url": "https://doi.org/10.1016/j.jfca.2026.109828",
+      "oa": true,
+      "license": "CC BY-NC-ND 4.0",
+      "categories": [
+        "Spectral Imaging",
+        "Data Analysis & AI"
+      ],
+      "glyph": "hsi",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
       "id": "10-1109-tgrs-2026-3758599-c2db70",
       "date": "2026-11-30",
       "title": "Global–Local Spatial–Spectral Context Modeling via Tree-Structured Mamba and Hypergraph for Hyperspectral Image Classification",
@@ -8077,5 +8703,5 @@
     }
   ],
   "removed": [],
-  "updated": "2026-12-26"
+  "updated": "2026-12-27"
 }

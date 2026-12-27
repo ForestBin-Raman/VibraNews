@@ -738,5 +738,10 @@
     "src": "covers/nanophotonics.jpg",
     "kind": "cover",
     "credit": "Journal cover · Nanophotonics"
+  },
+  "tạp chí y học việt nam": {
+    "src": "covers/t-p-ch-y-h-c-vi-t-nam.jpg",
+    "kind": "cover",
+    "credit": "Journal cover · Tạp chí Y học Việt Nam"
   }
 }
