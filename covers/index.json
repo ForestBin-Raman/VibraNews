@@ -743,5 +743,10 @@
     "src": "covers/t-p-ch-y-h-c-vi-t-nam.jpg",
     "kind": "cover",
     "credit": "Journal cover · Tạp chí Y học Việt Nam"
+  },
+  "military technical collection": {
+    "src": "covers/military-technical-collection.jpg",
+    "kind": "cover",
+    "credit": "Journal cover · Military Technical Collection"
   }
 }

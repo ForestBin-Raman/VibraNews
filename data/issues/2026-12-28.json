@@ -1,0 +1,684 @@
+{
+  "id": "2026-12-28",
+  "number": 9,
+  "date": "2026-12-28",
+  "window": [
+    "2026-12-28",
+    "2026-12-28"
+  ],
+  "articles": [
+    {
+      "id": "10-1021-acsami-6c19465-36958c",
+      "date": "2026-12-28",
+      "title": "Light-Responsive Dynamics and Surface-Enhanced Raman Scattering of Worm-Like Au Nanostructures",
+      "authors": "Bixiao Li, Jilong Wu, Xiaohu Mi, Zhengkun Fu, Hongyan Wang, Ruichan Lv",
+      "institutions": [
+        "Xidian University",
+        "Shaanxi Normal University",
+        "Shaanxi University of Chinese Medicine"
+      ],
+      "journal": "ACS Applied Materials &amp; Interfaces",
+      "doi": "10.1021/acsami.6c19465",
+      "url": "https://doi.org/10.1021/acsami.6c19465",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "SERS / TERS",
+        "Photothermal IR"
+      ],
+      "glyph": "mip",
+      "summary": "Anisotropic gold nanostructures combine tunable optical properties with spatially nonuniform heating, providing a basis for studying light-responsive motion. Here, we prepare worm-like Au nanostructures with rounded Au−Ag heads and wrinkled tails and investigate their morphology, photothermal response, motion, and surface-enhanced Raman scattering (SERS) properties. Among the tested 405, 532, and 1064 nm illumination conditions, 1064 nm produces the strongest displacement response, which increases with nominal laser power. A model based on the observed morphology relates interfacial temperature gradients to local flow, axial loading, and particle drag. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1021-acsnano-6c16855-be2113",
+      "date": "2026-12-27",
+      "title": "Therapeutic Remodeling and Dynamic Molecular Monitoring of Diabetic Wounds",
+      "authors": "Hou ZK, Wang J, Zhu F, Du L, Ye Z, Zhou T, Wang X, Sun SK, Cai Q, Hao J, Liu D, Zhang C",
+      "institutions": [
+        "The Second Hospital of Tianjin Medical University",
+        "Cancer Nanomedicine Laboratory",
+        "Tianjin Medical University Cancer Institute and Hospital"
+      ],
+      "journal": "ACS nano",
+      "doi": "10.1021/acsnano.6c16855",
+      "url": "https://doi.org/10.1021/acsnano.6c16855",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Environmental",
+        "SERS / TERS"
+      ],
+      "glyph": "sers",
+      "summary": "Chronic wounds arise from persistent metabolic and inflammatory dysregulation and remain a major challenge in regenerative medicine. Although numerous bioactive materials have been developed to modulate pathological wound microenvironments, therapeutic efficacy is typically evaluated by delayed macroscopic outcomes, with limited access to the dynamic molecular states that govern regeneration. Here, we develop a molecular feedback-guided regenerative nanoplatform that integrates therapeutic intervention with longitudinal decoding of wound molecular trajectories. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "europepmc"
+    },
+    {
+      "id": "10-1117-1-ap-9-1-010503-676a0d",
+      "date": "2026-12-27",
+      "title": "Chem-SIM resolves vibrational contrast in cellular compartments",
+      "authors": "Xu Liu, Qing Yang",
+      "institutions": [
+        "Zhejiang University"
+      ],
+      "journal": "Advanced Photonics",
+      "doi": "10.1117/1.ap.9.1.010503",
+      "url": "https://doi.org/10.1117/1.ap.9.1.010503",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Cell Biology",
+        "Photothermal IR"
+      ],
+      "glyph": "mip",
+      "summary": "Fluorescence microscopy resolves cellular structures and their dynamics but provides limited information about the molecular composition of labeled compartments. Fluorescence-detected mid-infrared photothermal microscopy adds vibrational contrast although weak modulation and water absorption complicate chemical measurements at high spatial resolution. Ji-Xin Cheng’s group addresses these constraints with Chem-SIM, combining structured illumination with Poisson maximum-likelihood demodulation, spectral normalization and photothermal relaxation gating. The method recovers compartment-resolved spectra from cells in aqueous media and supports selected-band imaging of moving lipid droplets. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1117-1-jnp-20-046004-5de117",
+      "date": "2026-12-27",
+      "title": "Optical logic gates with ultrahigh contrast ratios enabled by actively addressed exceptional points in Dirac semimetal metasurfaces",
+      "authors": "Yong Tuo, Yuegang Chen",
+      "institutions": [
+        "Guizhou University"
+      ],
+      "journal": "Journal of Nanophotonics",
+      "doi": "10.1117/1.jnp.20.046004",
+      "url": "https://doi.org/10.1117/1.jnp.20.046004",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "THz & Low-Frequency"
+      ],
+      "glyph": "thz",
+      "summary": "Exceptional Points (EPs) are spectral singularities where both eigenvalues and eigenvectors are degenerate in non-Hermitian systems. In metasurfaces, the realization of EPs generally relies on careful control of structural parameters to balance modal coupling and losses. Here, we propose an actively addressable EP metasurface based on the tunable terahertz permittivity of Dirac semimetals (DS). The metasurface consists of periodically arranged Dirac semimetal and gold (Au) strips, in which two orthogonal resonant modes are coupled through near-field interaction. In the designed structure, active addressing of the EP was achieved by dynamically adjusting the Fermi level of the DS. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1364-opticaopen-35492491-v1-0909ca",
+      "date": "2026-12-26",
+      "title": "Fast and robust launch power configuration for ultra-wideband optical links impaired by inter-channel stimulated Raman scattering through generative modeling",
+      "authors": "Faisal Khan, Zhuojun Cai, Yaoyuan Liang, Hongcheng Wu, SEN SHEN, Wanxin Zhao, Shuangyi Yan, Dimitra E. Simeonidou",
+      "institutions": [
+        "Tsinghua Shenzhen International Graduate School",
+        "Tsinghua University",
+        "University of Bristol"
+      ],
+      "journal": "",
+      "doi": "10.1364/opticaopen.35492491.v1",
+      "url": "https://doi.org/10.1364/opticaopen.35492491.v1",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Neurology",
+        "SRS / CARS",
+        "Data Analysis & AI"
+      ],
+      "glyph": "srs",
+      "summary": "Ultra-wideband (UWB) transmission increases the capacity of existing fiber infrastructure but introduces new challenges for channels’ power management. Inter-channel stimulated Raman scattering (ISRS) transfers power from higher- to lower-frequency channels, including from the C band to the L band, and modifies longitudinal signal power profiles, thereby altering the generation of Kerr nonlinear interference (NLI). Realizing the capacity potential of the expanded spectrum therefore requires carefully-coordinated launch-power (LP) configuration, but accounting jointly for ISRS and Kerr NLI can make this optimization nonconvex. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-18268-bsgm2026v78n3a18032-b4f103",
+      "date": "2026-12-26",
+      "title": "Análisis de procedencia y de huellas de uso en una punta de obsidiana del tipo Folsom (10,000-9000 AP) mediante las técnicas de FTIR, PIXE y SEM-EDS",
+      "authors": "Rodrigo Esparza-López, José Luis Ruvalcaba-Sil, Edgar Quero Gutiérrez",
+      "institutions": [],
+      "journal": "Boletín de la Sociedad Geológica Mexicana",
+      "doi": "10.18268/bsgm2026v78n3a18032",
+      "url": "https://doi.org/10.18268/bsgm2026v78n3a18032",
+      "oa": true,
+      "license": "CC BY-NC-ND 4.0",
+      "categories": [
+        "IR / NIR"
+      ],
+      "glyph": "ir",
+      "summary": "En la temporada de campo de 1999 del sitio arqueológico Guachimontones, en Teuchitlán, Jalisco, se halló una punta Folsom reutilizada en un contexto de ofrenda del juego de pelota monumental datado para el Preclásico tardío (400 a. C.-200 d. C.). Dada la importancia del hallazgo por la poca información que existe sobre este tipo de puntas en el territorio mexicano, se decidió llevar a cabo un estudio fisicoquímico de su composición y de huellas de uso. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1021-acs-jpcc-6c05973-cd1f5a",
+      "date": "2026-12-25",
+      "title": "Continuous Control of Plasmon Coherence via Structural Asymmetry in Au Nanogap Trimer Structures",
+      "authors": "Yuto Masuda, Keisuke Imaeda, Sou Ryuzaki, Kosei Ueno",
+      "institutions": [
+        "Hokkaido University"
+      ],
+      "journal": "The Journal of Physical Chemistry C",
+      "doi": "10.1021/acs.jpcc.6c05973",
+      "url": "https://doi.org/10.1021/acs.jpcc.6c05973",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "SERS / TERS"
+      ],
+      "glyph": "sers",
+      "summary": "Localized surface plasmon resonances (LSPRs) strongly confine electromagnetic fields to the nanoscale and have been widely used to enhance various plasmon-assisted phenomena, including surface-enhanced Raman scattering (SERS), nonlinear optical responses, and photochemical reactions. The enhancement of these phenomena is governed not only by electromagnetic field localization but also by plasmon coherence, characterized by the plasmon dephasing time (T2). While considerable efforts have been devoted to controlling near-field localization through nanogap and structural design, establishing systematic design principles for controlling plasmon coherence remains an important challenge. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-1364-prj-614510-8048ef",
+      "date": "2026-12-24",
+      "title": "Recyclable FA/Ag/PDMS cavity array coupled with magnetically driven assembly for SERS detection of ultratrace methylmercury",
+      "authors": "Rongyan Liu, Caiyan Qiu, Yu Guo, Yumeng Wang, Hao Li, 邵明瑞, Xiaofei Zhao, Zhen Li, C Zhang, Chundong Liu, Jing Yu",
+      "institutions": [
+        "Shandong Normal University",
+        "Qilu Normal University",
+        "Shandong Management University"
+      ],
+      "journal": "Photonics Research",
+      "doi": "10.1364/prj.614510",
+      "url": "https://doi.org/10.1364/prj.614510",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Environmental",
+        "SERS / TERS"
+      ],
+      "glyph": "sers",
+      "summary": "Surface-enhanced Raman scattering (SERS) holds great promise for methylmercury (MeHg) detection, yet simultaneously achieving high sensitivity, uniform signal response, and batch-to-batch reproducibility remains challenging due to inherent hotspot inhomogeneity and substrate variability. Herein, we design a magnetically self-assembled particle-in-cavity (PIC) architecture, in which Fe 3 O 4 / Ag (FA) nanoparticles are precisely driven by an external magnetic field into a reusable Ag-coated PDMS bowl-shaped cavity array (Ag/PDMS cavity), forming an FA/Ag/PDMS cavity. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-62225-2583049x-2026-6-6-7384-9cc959",
+      "date": "2026-12-24",
+      "title": "Kinetic Modelling of Laser - Plasma Interaction in Spin-Polarized Quantum Plasmas",
+      "authors": "Punit Kumar",
+      "institutions": [
+        "University of Lucknow"
+      ],
+      "journal": "International Journal of Advanced Multidisciplinary Research and Studies",
+      "doi": "10.62225/2583049x.2026.6.6.7384",
+      "url": "https://doi.org/10.62225/2583049x.2026.6.6.7384",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Environmental",
+        "Materials",
+        "SRS / CARS"
+      ],
+      "glyph": "srs",
+      "summary": "Laser - plasma interaction is a cornerstone of modern plasma physics with applications ranging from inertial confinement fusion to advanced particle acceleration and semiconductor technologies. In high density and strongly magnetized environments, quantum effects and spin polarization become significant, leading to new collective behaviours not captured by classical models. In this work, we develop a kinetic framework for laser - plasma interaction in spin-polarized quantum plasmas by extending the Vlasov–Maxwell system to include spin-resolved distribution functions. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "https-www-cetjournal-it-index-php-cet-article-view-cet261310-445183",
+      "date": "2026-12-24",
+      "title": "Kinetic ATR-FTIR Analysis of the Morpholine–Sodium Monochloroacetate Reaction",
+      "authors": "Sadoqat Olimovna Mamatkulova, Максумова Айтура Ситдиковна",
+      "institutions": [],
+      "journal": "Chemical engineering transactions",
+      "doi": null,
+      "url": "https://www.cetjournal.it/index.php/cet/article/view/CET26131065",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Pharmaceutics",
+        "IR / NIR"
+      ],
+      "glyph": "ir",
+      "summary": "Organic nitrogen-containing compounds, including morpholine derivatives, are widely used in chemistry, pharmaceuticals, and technological processes. Studying the kinetic laws of the reactions for obtaining these morpholine derivatives is crucial for determining the thermodynamic parameters of the process under optimal conditions. Real-time monitoring of the reaction and determination of kinetic parameters were conducted using ATR-FTIR spectroscopy. The experiments were performed at 60, 70, and 80°C under constant stirring conditions. Changes in the absorption zone within the range of 1580–1670 1/cm were observed during the reaction, and this zone was selected as the primary kinetic region. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "https-www-cetjournal-it-index-php-cet-article-view-cet261310-7b5e04",
+      "date": "2026-12-24",
+      "title": "Upgrading Discoloured Low-Molecular-Weight Polyethylene to Wax-Grade Feedstock via Natural Bentonite Treatment: A Physicochemical and FTIR Study",
+      "authors": "Adham Norkobilov, Ravshan Adilov, Bobur B. Aykhodjayev, Saparbay B. Yuldoshev, Shohrukh B. Khonkulov, Khurshid A. Muzafarova, Saidumarkhan S. Saidakhmadov",
+      "institutions": [],
+      "journal": "Chemical engineering transactions",
+      "doi": null,
+      "url": "https://www.cetjournal.it/index.php/cet/article/view/CET26131031",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Materials",
+        "IR / NIR"
+      ],
+      "glyph": "ir",
+      "summary": "Polyethylene polymerisation lines generate a side stream of low-molecular-weight polyethylene (LMW-PE) whose grey-yellow tint depresses its commercial worth as a wax precursor. Here, natural PBG-type bentonite mined in the Navoi region of Uzbekistan was tested as an inexpensive bleaching aid for off-colour LMW-PE (initial Whiteness Index (WI0) = -24 ± 1.5, ASTM E313). A single-variable screening was performed across 130–170 °C, 0–60 min residence time and 0–30 wt% adsorbent dose. Optimum conditions of 150 °C, 30 min and 20 wt% loading delivered WI = 70 ± 1.9 with a yield of 94.3 ± 0.5 %. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-56220-uwjst-v10i-257-4ab995",
+      "date": "2026-12-24",
+      "title": "Physicochemical and Fourier Transform Infrared Spectrometer Profiles of Entada africana (Fabaceae) Leaves",
+      "authors": "Amedu Ameh",
+      "institutions": [],
+      "journal": "University of Wah Journal of Science and Technology (UWJST)",
+      "doi": "10.56220/uwjst.v10i.257",
+      "url": "https://doi.org/10.56220/uwjst.v10i.257",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Pharmaceutics",
+        "IR / NIR",
+        "General Technology"
+      ],
+      "glyph": "ir",
+      "summary": "Entada africana, a medicinal plant widely distributed in tropical Africa, is traditionally used to treat fever, inflammation, and infectious and wound-related illnesses. Despite its ethnomedicinal use, quality-control data for its leaves remain limited. This study examined the physico-chemical parameters and Fourier Transform Infrared (FT.IR) spectroscopic profiles of Entada africana leaves to establish baseline data for herbal medicine standardization. The leaves were collected, authenticated, shade-dried, pulverized and subjected to physico-chemical analysis: pH, moisture content, ash values, and extractive values. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-26434-chemrxiv-15014750-v1-625b12",
+      "date": "2026-12-22",
+      "title": "Mechanochemistry for SERS Substrate Manufacturing: Materials, Interfaces, and Functional Integration",
+      "authors": "Brian Youden, Runqing Jiang, Yingbo Huang, Mark Roy Servos, Ken D. Oakes, Xu Zhang",
+      "institutions": [
+        "Cape Breton University",
+        "University of Waterloo"
+      ],
+      "journal": "ChemRxiv",
+      "doi": "10.26434/chemrxiv.15014750/v1",
+      "url": "https://doi.org/10.26434/chemrxiv.15014750/v1",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Materials",
+        "SERS / TERS"
+      ],
+      "glyph": "sers",
+      "summary": "Surface-enhanced Raman spectroscopy (SERS) relies critically on the composition, structure, properties, and interfacial chemistry of its substrates, yet manufacturing substrates that combine high analytical performance with reproducibility, stability, scalability, and sustainability remains challenging. Mechanochemistry offers an emerging approach to SERS substrate manufacturing by using mechanical energy not only for material synthesis but also for engineering material properties, nanoscale organization, interfaces, and substrate configurations. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-33577-2312-4458-35-2026-210-222-2df14e",
+      "date": "2026-12-21",
+      "title": "Development trends of armored vehicle smoke grenade launchers in nato countries and the 902 \"Tucha\" system",
+      "authors": "Максим Янчук, Serhii Kuzmenko",
+      "institutions": [],
+      "journal": "Military Technical Collection",
+      "doi": "10.33577/2312-4458.35.2026.210-222",
+      "url": "https://doi.org/10.33577/2312-4458.35.2026.210-222",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Dermatology",
+        "Spectral Imaging"
+      ],
+      "glyph": "hsi",
+      "summary": "Effective masking is a critical element for the survival of armored vehicles on the modern battlefield. In the face of the mass proliferation of precision-guided munitions equipped with laser guidance systems, thermal imagers, and other sensors, traditional protection methods are becoming insufficient. Smoke (aerosol) screening systems (SSS) have evolved from simple visual obstacles into complex multispectral systems capable of concealing vehicles across a wide range of radiation, including infrared and laser spectrums. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": {
+        "src": "covers/military-technical-collection.jpg",
+        "kind": "cover",
+        "credit": "Journal cover · Military Technical Collection"
+      },
+      "source": "openalex"
+    },
+    {
+      "id": "10-3389-fchem-2026-2015420-bf26f2",
+      "date": "2026-12-17",
+      "title": "A ratiometric ECL–SERS biosensor coupled with CRISPR/Cas13a amplification for ultrasensitive and clinical detection of brain natriuretic peptide",
+      "authors": "Jacob Wekalao, Amuthakkannan Rajakannu, Kabeer Usman Abdulrazaq",
+      "institutions": [
+        "National Forensic Sciences University",
+        "National University of Science and Technology"
+      ],
+      "journal": "Frontiers in Chemistry",
+      "doi": "10.3389/fchem.2026.2015420",
+      "url": "https://doi.org/10.3389/fchem.2026.2015420",
+      "oa": true,
+      "license": "CC BY",
+      "categories": [
+        "Neurology",
+        "SERS / TERS",
+        "General Technology"
+      ],
+      "glyph": "sers",
+      "summary": "Introduction: Brain natriuretic peptide (BNP) is the principal circulating biomarker of heart failure (HF), yet conventional immunoassays are limited to the low-pg mL -1 range, require centralised instrumentation and are prone to signal drift. Here, a ratiometric dual-channel biosensor combining electrochemiluminescence (ECL) and surface-enhanced Raman scattering (SERS) with CRISPR/Cas13a amplification is reported. Methods: A Ti 3 C 2 MXene/CsPbBr 3 @polydopamine (PDA)@gold nanoparticle (AuNP) nanocomposite (PAM) electrode was functionalised with a DNA cube wireframe (WF) co-organising a BNP-specific aptamer, ferrocene (Fc) SERS reporters and a gate/blocker strand (D1). …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-1007-s12247-026-11186-6-056d48",
+      "date": "2026-12-16",
+      "title": "Gold Nanocluster SERS Sensor Enables Sensitive Detection of Amyloid beta Oligomers in Biological Fluids",
+      "authors": "Khaja Moinuddin Shaik, Niladri Srichandan Mallick, Loganathan Gayathri, Bhavin R. Kansara, Sanjana Jakhal, Pirangi Srikanth, Sukhendu Nandi",
+      "institutions": [
+        "National Institute of Pharmaceutical Education and Research",
+        "Indian Institute of Science Education and Research Mohali"
+      ],
+      "journal": "Journal of Pharmaceutical Innovation",
+      "doi": "10.1007/s12247-026-11186-6",
+      "url": "https://doi.org/10.1007/s12247-026-11186-6",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "SERS / TERS"
+      ],
+      "glyph": "sers",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-1016-j-microc-2026-120693-4513aa",
+      "date": "2026-12-16",
+      "title": "In-situ growth of ZIF-67 nanocrystals on carbon cloth for plasmon-free SERS detection of amyloid-β peptides",
+      "authors": "Beibei Zhang, Kena Luo, Yifei Mei, Shanshan Rong, Kaiyue Wang, Puheng Liu, Qi Yao, Bin He, Beibei Hao, Pengfei Cheng, Wenming He, Qinwen Wang, Tao Jiang, Qiaoxia Hu",
+      "institutions": [
+        "Ningbo University"
+      ],
+      "journal": "Microchemical Journal",
+      "doi": "10.1016/j.microc.2026.120693",
+      "url": "https://doi.org/10.1016/j.microc.2026.120693",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "SERS / TERS"
+      ],
+      "glyph": "sers",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-1021-acs-jpcc-6c07274-4bbe66",
+      "date": "2026-12-14",
+      "title": "KI-Induced Plasmon Coupling of Anisotropic Gold Nanostructures for 1064 nm-Excited SERS Detection",
+      "authors": "Wei Peng, Congshu Huang, Ling-Yun Hu, Chao qun Li, Wen Hui Liu, Jing Jing Wang, Haiyan Zhuang",
+      "institutions": [
+        "Luoyang Ship Material Research Institute",
+        "Xiamen University"
+      ],
+      "journal": "The Journal of Physical Chemistry C",
+      "doi": "10.1021/acs.jpcc.6c07274",
+      "url": "https://doi.org/10.1021/acs.jpcc.6c07274",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "SERS / TERS",
+        "IR / NIR"
+      ],
+      "glyph": "sers",
+      "summary": "Surface-enhanced Raman spectroscopy (SERS) analysis using 1064 nm excitation is highly attractive for complex molecular systems because it minimizes fluorescence interference. However, conventional noble metal nanoparticles typically exhibit localized surface plasmon resonance only in the visible region; their limited spectral overlap with the 1064 nm excitation wavelength results in weak SERS signals. Herein, we report plasmonically coupled gold nanostructures (PC-Au) prepared by KI-induced aggregation of anisotropic disk-like Au nanoparticles. This structure exhibits a prominent near-infrared (NIR) plasmon coupling band at approximately 1100 nm. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-1016-j-microc-2026-120611-f6ebf0",
+      "date": "2026-12-12",
+      "title": "Fiber network structure-regulated Ag nanoparticle deposition on flexible paper substrates for trace contaminant detection by SERS",
+      "authors": "Ning Ma, Shengyu Ling, Xinyu Jiang, Yichuan Kou, Yilin Zhang, Huanhuan Li, Lengyuan Niu, Yinyan Gong, Can Li, Xueliang Zhu",
+      "institutions": [
+        "China Jiliang University"
+      ],
+      "journal": "Microchemical Journal",
+      "doi": "10.1016/j.microc.2026.120611",
+      "url": "https://doi.org/10.1016/j.microc.2026.120611",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "SERS / TERS"
+      ],
+      "glyph": "sers",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-1080-00032719-2026-2774469-af923f",
+      "date": "2026-12-10",
+      "title": "Tailored Silver Nanoparticles Functionalized with Malonic Acid for Ultrasensitive Detection of Mo(VI) and Cr(VI) Ions Using SERS",
+      "authors": "Aparna Tiwari, Aarti Jaiswal, Sweta Sharma, Kailash Narayan Uttam",
+      "institutions": [
+        "University of Allahabad",
+        "Indian Institute of Technology Kanpur",
+        "Dr. Hari Singh Gour University"
+      ],
+      "journal": "Analytical Letters",
+      "doi": "10.1080/00032719.2026.2774469",
+      "url": "https://doi.org/10.1080/00032719.2026.2774469",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Environmental",
+        "SERS / TERS",
+        "IR / NIR"
+      ],
+      "glyph": "sers",
+      "summary": "The sensitive and selective detection of toxic metal ions in water is an urgent demand due to water borne diseases. In the present study, malonic acid-functionalized silver nanoparticles (MA-AgNPs) were synthesized via chemical reduction method and employed for the rapid detection of molybdenum (Mo(VI)) and chromium (Cr(VI)) ions in an aqueous solution using surface enhanced Raman scattering (SERS). …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-1021-acsomega-6c11559-1b57ba",
+      "date": "2026-12-08",
+      "title": "From Lead Speciation to Sensing and Capture: Advances and Challenges in Water Treatment",
+      "authors": "Josue Abraham Lara Zavala, Priyansha Gupta, Susana Silva Martínez, Naveen Kumar Reddy Bogireddy, Manish Kumar",
+      "institutions": [
+        "Universidad Autónoma del Estado de Morelos",
+        "Universidad Nacional Autónoma de México",
+        "Tecnológico de Monterrey"
+      ],
+      "journal": "ACS Omega",
+      "doi": "10.1021/acsomega.6c11559",
+      "url": "https://doi.org/10.1021/acsomega.6c11559",
+      "oa": true,
+      "license": "CC BY",
+      "categories": [
+        "Environmental",
+        "Neurology",
+        "SERS / TERS"
+      ],
+      "glyph": "sers",
+      "summary": "Lead (Pb) is a persistent cumulative neurotoxin for which no safe biological threshold has been established, posing substantial health risks even at concentrations below regulatory guidelines, including the WHO drinking water standard of 10 μg/L). We examine the environmental speciation, exposure pathways, and toxicological mechanisms of Pb, with particular emphasis on its competitive displacement of Ca2+ within essential biological systems. Conventional monitoring and remediation benchmarks are evaluated alongside emerging technologies, including nanostructured iron oxides (Fe2O3), modified zeolites, functionalized carbons, metal–organic frameworks (MOFs), and two-dimensional MXenes. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-1016-j-colsurfa-2026-142535-8ae52b",
+      "date": "2026-12-06",
+      "title": "Ultrafast laser-fabricated open wettability-gradient microgrooves for SERS detection",
+      "authors": "Chunsen Huang, 李春波, Lingjian Meng, Mengcheng Gong, Jide Han, Huan Yang",
+      "institutions": [
+        "Shenzhen Technology University",
+        "Putian University"
+      ],
+      "journal": "Colloids and Surfaces A: Physicochemical and Engineering Aspects",
+      "doi": "10.1016/j.colsurfa.2026.142535",
+      "url": "https://doi.org/10.1016/j.colsurfa.2026.142535",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "SERS / TERS"
+      ],
+      "glyph": "sers",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-1016-j-jfca-2026-109739-f64521",
+      "date": "2026-12-04",
+      "title": "Chiral near-field regulation in gold nanohelices enables single-spectrum recognition of amino acid enantiomers",
+      "authors": "Xinai Zhang, Zeyan Liu, Xinxin Wu, Yongqiang Shi, Zhihua Li, Xiaowei Huang, Kaiyi Zheng, Zhecong Yuan, Jiyong Shi, Xiaobo Zou",
+      "institutions": [
+        "Jiangsu University"
+      ],
+      "journal": "Journal of Food Composition and Analysis",
+      "doi": "10.1016/j.jfca.2026.109739",
+      "url": "https://doi.org/10.1016/j.jfca.2026.109739",
+      "oa": true,
+      "license": "CC BY-NC-ND",
+      "categories": [
+        "Food & Agriculture",
+        "SERS / TERS"
+      ],
+      "glyph": "sers",
+      "summary": "Molecular chirality plays a pivotal role in biological functions, sensory attributes, and food quality. Herein, we develop a chiral plasmonic surface-enhanced Raman scattering (SERS) platform based on gold nanohelices that enables direct, single-spectrum recognition of amino acid enantiomers via nanochirality-mediated molecular regulation. Using D- or L-cysteine as chiral inductors, gold nanorod seeds were stereospecifically grown into helical plasmonic nanostructures with tailored handedness, thereby generating localized chiral electromagnetic hotspots and enantioselective molecular adsorption interfaces. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-1002-ctm2-70983-55a450",
+      "date": "2026-12-01",
+      "title": "Machine learning-assisted erythrocyte Raman spectroscopy identifies molecular signatures of basal and squamous cell carcinoma",
+      "authors": "Patel MT, Thomas JL, Heagerty AHM, Goldberg Oppenheimer P",
+      "institutions": [
+        "Advanced Nanomaterials Structures and Applications Centre",
+        "Healthcare Technologies Institute",
+        "Institute of Clinical Sciences"
+      ],
+      "journal": "Clinical and translational medicine",
+      "doi": "10.1002/ctm2.70983",
+      "url": "https://doi.org/10.1002/ctm2.70983",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Oncology",
+        "Spontaneous Raman",
+        "Data Analysis & AI"
+      ],
+      "glyph": "raman",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "europepmc"
+    },
+    {
+      "id": "10-1134-s1607672926600879-eeba04",
+      "date": "2026-12-01",
+      "title": "Dynamics of the Redox State of Submembrane Hemoglobin in Erythrocytes under Post-ischemic Reperfusion in Rats",
+      "authors": "Z V Bochkova, M A Khlystova, V A Katrukha, E Yu Parshina, A A Baizhumanov, A M Karkhov, V A Oleinikov, V A Mitkevich, A A Makarov, D S Bilan, N A Brazhe, V V Belousov",
+      "institutions": [
+        "Russian Academy of Sciences",
+        "Lomonosov Moscow State University",
+        "Institute of Bioorganic Chemistry"
+      ],
+      "journal": "PubMed",
+      "doi": "10.1134/s1607672926600879",
+      "url": "https://doi.org/10.1134/s1607672926600879",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Environmental",
+        "Neurology",
+        "SERS / TERS"
+      ],
+      "glyph": "sers",
+      "summary": "Studies on reperfusion following cerebral ischemia are focused on oxidative stress in brain cells upon restoration of oxygen supply, which is determined by the O2-transport capacity of erythrocyte hemoglobin. Besides, changes in hemoglobin functional properties and their sensitivity to reactive oxidant species released from the ischemic brain remain poorly understood. We investigated the redox state of submembrane hemoglobin in rat erythrocytes, which is particularly sensitive to pathological changes in the extracellular environment by surface-enhanced Raman spectroscopy (SERS). …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-1016-j-sciaf-2026-e03799-295a70",
+      "date": "2026-12-01",
+      "title": "Multi-analytical characterization and identification of five natural mineral stones from the Mibladen mining site in Midelt, Morocco",
+      "authors": "Mohamed El Omari, Mohamed El Amraoui, Lahcen Bejjit, Imane FIKRI, Mustapha Haddad, Saidia Ait Lyazidi, Aumeur El Amrani, Salam Khrissi",
+      "institutions": [
+        "Université Moulay Ismail de Meknes",
+        "Cadi Ayyad University"
+      ],
+      "journal": "Scientific African",
+      "doi": "10.1016/j.sciaf.2026.e03799",
+      "url": "https://doi.org/10.1016/j.sciaf.2026.e03799",
+      "oa": true,
+      "license": "CC BY",
+      "categories": [
+        "Spontaneous Raman",
+        "IR / NIR"
+      ],
+      "glyph": "ir",
+      "summary": "This work presents the results of characterization and identification by Raman spectroscopy, Fourier transform infrared spectroscopy, X-ray diffraction and X-ray fluorescence, of five natural minerals coming from Mibladen mining in Midelt region, Morocco. The combination of these spectroscopic techniques has permitted to identify the five minerals: vanadinite, wulfenite, cerussite, galena and manganite. The identified vanadinite is characterized by a main Raman band at 828 cm −1 , an infrared absorption band at 712 cm −1 , Wulfenite exhibits a prominent Raman band at 872 cm −1 , both infrared absorption bands at 740 and 765 cm −1 . …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    }
+  ],
+  "removed": [],
+  "updated": "2026-12-28"
+}
