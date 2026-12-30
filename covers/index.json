@@ -748,5 +748,10 @@
     "src": "covers/military-technical-collection.jpg",
     "kind": "cover",
     "credit": "Journal cover · Military Technical Collection"
+  },
+  "radiocarbon": {
+    "src": "covers/radiocarbon.jpg",
+    "kind": "cover",
+    "credit": "Journal cover · Radiocarbon"
   }
 }
