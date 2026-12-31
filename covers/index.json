@@ -753,5 +753,15 @@
     "src": "covers/radiocarbon.jpg",
     "kind": "cover",
     "credit": "Journal cover · Radiocarbon"
+  },
+  "cirugía y cirujanos (english edition)": {
+    "src": "covers/cirug-a-y-cirujanos-english-edition.jpg",
+    "kind": "cover",
+    "credit": "Journal cover · Cirugía y Cirujanos (English Edition)"
+  },
+  "jurnal keteknikan pertanian": {
+    "src": "covers/jurnal-keteknikan-pertanian.jpg",
+    "kind": "cover",
+    "credit": "Journal cover · Jurnal Keteknikan Pertanian"
   }
 }
