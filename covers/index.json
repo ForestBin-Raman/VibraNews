@@ -763,5 +763,10 @@
     "src": "covers/jurnal-keteknikan-pertanian.jpg",
     "kind": "cover",
     "credit": "Journal cover · Jurnal Keteknikan Pertanian"
+  },
+  "photonic sensors": {
+    "src": "covers/photonic-sensors.jpg",
+    "kind": "cover",
+    "credit": "Journal cover · Photonic Sensors"
   }
 }
