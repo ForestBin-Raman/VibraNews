@@ -1197,5 +1197,25 @@
   "relevant": 1051,
   "added": 59,
   "venue_rejected": 119
+ },
+ {
+  "date": "2027-01-02 10:46",
+  "issue": "2026-12-28",
+  "window": [
+   "2026-12-30",
+   "2027-01-02"
+  ],
+  "sources": {
+   "europepmc": 195,
+   "openalex": 3239,
+   "crossref": 9952,
+   "crossref_core_journals": 2,
+   "arxiv": 33
+  },
+  "raw": 13421,
+  "unique": 9046,
+  "relevant": 1036,
+  "added": 44,
+  "venue_rejected": 115
  }
 ]

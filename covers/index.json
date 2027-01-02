@@ -768,5 +768,10 @@
     "src": "covers/photonic-sensors.jpg",
     "kind": "cover",
     "credit": "Journal cover · Photonic Sensors"
+  },
+  "communications in science and technology": {
+    "src": "covers/communications-in-science-and-technology.jpg",
+    "kind": "cover",
+    "credit": "Journal cover · Communications in Science and Technology"
   }
 }
